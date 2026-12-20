@@ -210,6 +210,33 @@ button{font-family:inherit}
   .prep,.check{flex-direction:column;gap:2px}
 }
 
+/* ---------- 번호 검색 ---------- */
+.jump{display:flex;align-items:center;gap:8px;flex:none}
+.jump input{width:96px;height:48px;border-radius:12px;border:2px solid var(--gold);background:#fff;color:#141414;
+  font-family:var(--serif);font-weight:900;font-size:22px;text-align:center;padding:0 8px;-moz-appearance:textfield}
+.jump input::placeholder{font-family:var(--sans);font-weight:600;font-size:16px;color:#6B6458}
+.jump input::-webkit-outer-spin-button,.jump input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.jump button{height:48px;padding:0 18px;border-radius:12px;border:0;background:#141414;color:#F7F4EE;font-weight:800;font-size:18px;cursor:pointer;white-space:nowrap}
+.jump-sec{padding:20px 0 0}
+.jump-box{display:flex;align-items:center;justify-content:space-between;gap:14px 18px;flex-wrap:wrap;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 20px}
+.jump-box .jt{font-weight:800;font-size:calc(clamp(18px,2.3vw,21px) * var(--fs))}
+.jump-box .jt small{display:block;font-weight:500;font-size:15px;color:var(--ink2)}
+.jump-box .jump input{width:120px;height:58px;font-size:26px}
+.jump-box .jump button{height:58px;padding:0 24px;font-size:20px}
+.chapnav .jump input{width:72px;height:44px;font-size:19px;border-width:1.5px}
+.chapnav .jump input::placeholder{font-size:14px}
+.chapnav .jump button{height:44px;padding:0 14px;font-size:16px;background:var(--gold);color:#141414}
+@media (max-width:767px){
+  .jump-box{padding:14px}
+  .jump-box .jump{width:100%}
+  .jump-box .jump input{flex:1;width:auto}
+  .chapnav .inner{gap:8px;padding:0 10px}
+  .chapnav .jump input{width:58px;font-size:18px;padding:0 4px}
+  .chapnav .jump button{padding:0 11px}
+}
+.card.flash{animation:flash 2.2s ease}
+@keyframes flash{0%,40%{box-shadow:0 0 0 5px rgba(184,147,90,.75);border-color:var(--gold)}100%{box-shadow:0 0 0 0 rgba(184,147,90,0)}}
+
 /* ---------- 푸터 ---------- */
 footer{background:var(--charcoal);color:var(--ivory-text);margin-top:96px;padding:48px 0 110px;text-align:center}
 footer .brand{font-family:var(--serif);font-weight:700;font-size:calc(20px * var(--fs));margin-bottom:8px}
@@ -270,6 +297,18 @@ footer .small{font-size:15px;color:#CFC8BA;margin-top:14px;letter-spacing:.06em}
     </div>
   </section>
 
+  <section class="jump-sec" aria-label="프롬프트 번호 검색">
+    <div class="wrap">
+      <div class="jump-box">
+        <div class="jt">프롬프트 번호로 바로 찾기<small>01~80 번호를 입력하고 이동을 누르세요 (예: 6 또는 06)</small></div>
+        <form class="jump" role="search" aria-label="프롬프트 번호로 이동" novalidate>
+        <input type="number" inputmode="numeric" pattern="[0-9]*" min="1" max="80" placeholder="번호" aria-label="이동할 실습 번호 (1~80)">
+        <button type="submit">이동</button>
+      </form>
+      </div>
+    </div>
+  </section>
+
   <section class="sec" aria-labelledby="mission-title">
     <div class="wrap">
       <div class="sec-head">
@@ -295,6 +334,10 @@ footer .small{font-size:15px;color:#CFC8BA;margin-top:14px;letter-spacing:.06em}
   <nav class="chapnav" aria-label="챕터 이동">
     <div class="inner">
       <div class="scroller" id="chapnav"></div>
+      <form class="jump" role="search" aria-label="프롬프트 번호로 이동" novalidate>
+        <input type="number" inputmode="numeric" pattern="[0-9]*" min="1" max="80" placeholder="번호" aria-label="이동할 실습 번호 (1~80)">
+        <button type="submit">이동</button>
+      </form>
       <div class="fontctl" role="group" aria-label="글자 크기 조절">
         <button type="button" data-fs="1" aria-pressed="true">가</button>
         <button type="button" data-fs="1.15" aria-pressed="false">가+</button>
@@ -1212,6 +1255,25 @@ document.addEventListener("click", async e => {
     toast("자동 복사가 안 되는 환경입니다. 선택된 글을 길게 눌러 복사하세요");
   }
 });
+
+/* ===== 번호 검색 ===== */
+function jumpTo(raw) {
+  const n = parseInt(String(raw).replace(/[^0-9]/g, ""), 10);
+  if (!(n >= 1 && n <= 80)) { toast("01~80 사이의 번호를 입력하세요"); return false; }
+  const el = document.getElementById("p" + String(n).padStart(2, "0"));
+  if (!el) return false;
+  history.replaceState(null, "", "#" + el.id);
+  el.scrollIntoView({ behavior: "smooth", block: "start" });
+  el.classList.remove("flash"); void el.offsetWidth; el.classList.add("flash");
+  return true;
+}
+document.querySelectorAll("form.jump").forEach(f => f.addEventListener("submit", e => {
+  e.preventDefault();
+  const inp = f.querySelector("input");
+  const v = inp.value;
+  inp.blur();                       // 모바일 키보드를 먼저 닫아 화면 흔들림 방지
+  setTimeout(() => { if (jumpTo(v)) inp.value = ""; }, 120);
+}));
 
 /* ===== 글자 크기 ===== */
 function setFs(v) {
