@@ -1,0 +1,1251 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 인생 프로필 사진 실습 프롬프트 80종 | 유쌤클래스</title>
+<meta name="description" content="파랑뜰 시민대학 AI로 만드는 인생 프로필 사진 - 스마트폰 촬영부터 AI 보정, 카카오톡 프로필 적용까지 실습 프롬프트 80종을 한 번에 복사하세요.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AI로 만드는 인생 프로필 사진 | 실습 프롬프트 80종">
+<meta property="og:description" content="오늘 카톡 프사가 바뀝니다 · 파랑뜰 시민대학 · 유쌤클래스 김유성 소장 · 스마트폰 촬영 → AI 보정 → 맞춤 스타일 → 프로필 적용">
+<meta name="theme-color" content="#141414">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-serif-kr@5.3.2/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-serif-kr@5.3.2/900.css">
+<style>
+:root{
+  --charcoal:#141414; --charcoal2:#1E1E1E; --ivory:#F7F4EE; --ivory-text:#F3EEE3;
+  --gold:#B8935A; --gold-dark:#8A6A38; --gold-light:#D9BE8C;
+  --ink:#1A1A1A; --ink2:#3D3A35; --line:#E3DCCF; --beige:#F3ECDF; --beige-line:#E2D5BE;
+  --green:#1E8E3E; --red:#D93025;
+  --fs:1;
+  --serif:'Noto Serif KR', 'Nanum Myeongjo', serif;
+  --sans:'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+  --nav-h:68px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--ivory); color:var(--ink); font-family:var(--sans);
+  font-size:calc(clamp(18px, 2.2vw, 21px) * var(--fs)); line-height:1.8;
+  word-break:keep-all; overflow-wrap:anywhere; overflow-x:hidden;
+}
+a{color:inherit}
+img{max-width:100%}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{width:100%;max-width:960px;margin:0 auto;padding:0 32px}
+@media (max-width:1199px){.wrap{max-width:860px;padding:0 24px}}
+@media (max-width:767px){.wrap{padding:0 16px}}
+
+/* ---------- 글자 크기 조절 ---------- */
+.fontctl{display:flex;gap:4px;align-items:center;flex:none}
+.fontctl button{
+  min-width:48px;height:44px;padding:0 10px;border-radius:22px;cursor:pointer;
+  font-weight:700;font-size:17px;line-height:1;border:1.5px solid currentColor;background:transparent;color:inherit;
+}
+.fontctl button[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#141414}
+.hero .fontctl{position:absolute;top:18px;right:18px;color:var(--ivory-text);z-index:3}
+.hero .fontctl button:not([aria-pressed="true"]){border-color:rgba(243,238,227,.55)}
+
+/* ---------- 히어로 ---------- */
+.hero{position:relative;background:var(--charcoal);color:var(--ivory-text);overflow:hidden;padding:96px 0 80px}
+.hero::before{content:"";position:absolute;inset:0;
+  background:radial-gradient(ellipse 70% 60% at 50% 38%, rgba(184,147,90,.16), transparent 70%),
+             radial-gradient(ellipse 40% 40% at 85% 90%, rgba(184,147,90,.08), transparent 70%);pointer-events:none}
+.vf{position:relative;max-width:820px;margin:0 auto;padding:56px 40px 48px;text-align:center}
+.vf .c{position:absolute;width:40px;height:40px;border-color:var(--gold);border-style:solid;border-width:0}
+.vf .tl{top:0;left:0;border-top-width:2px;border-left-width:2px}
+.vf .tr{top:0;right:0;border-top-width:2px;border-right-width:2px}
+.vf .bl{bottom:0;left:0;border-bottom-width:2px;border-left-width:2px}
+.vf .br{bottom:0;right:0;border-bottom-width:2px;border-right-width:2px}
+.vf-top,.vf-bottom{display:flex;justify-content:space-between;align-items:center;gap:12px;
+  font-size:13px;letter-spacing:.18em;color:var(--gold-light);font-family:var(--sans);font-weight:500}
+.vf-top{position:absolute;top:14px;left:56px;right:56px}
+.vf-bottom{position:absolute;bottom:14px;left:56px;right:56px}
+.rec{display:inline-flex;align-items:center;gap:8px}
+.rec i{width:9px;height:9px;border-radius:50%;background:var(--gold);display:inline-block;animation:blink 1.6s infinite}
+@keyframes blink{0%,60%{opacity:1}61%,100%{opacity:.25}}
+.focus{position:absolute;left:50%;top:50%;width:64px;height:64px;transform:translate(-50%,-50%);opacity:.12;pointer-events:none}
+.eyebrow{display:inline-block;font-size:14px;letter-spacing:.32em;color:var(--gold);font-weight:600;margin:10px 0 18px}
+.hero h1{font-family:var(--serif);font-weight:900;font-size:calc(clamp(34px, 6vw, 64px) * var(--fs));line-height:1.28;margin:0 0 14px;color:#FBF8F2;letter-spacing:-.01em}
+.hero .sub{font-family:var(--serif);font-weight:700;font-size:calc(clamp(20px, 3vw, 30px) * var(--fs));color:var(--gold-light);margin:0 0 30px}
+.goldline{width:72px;height:1px;background:var(--gold);margin:0 auto 26px;position:relative}
+.goldline::before,.goldline::after{content:"";position:absolute;top:-3px;width:7px;height:7px;border-radius:50%;border:1px solid var(--gold)}
+.goldline::before{left:-14px}.goldline::after{right:-14px}
+.meta{list-style:none;margin:0 auto 34px;padding:0;display:grid;gap:6px;color:var(--ivory-text)}
+.meta li{font-size:calc(clamp(17px, 2vw, 20px) * var(--fs))}
+.meta strong{color:var(--gold-light);font-weight:600;margin-right:6px}
+.flow{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px 8px;margin:0;padding:0;list-style:none}
+.flow li{display:flex;align-items:center;gap:8px}
+.flow span{display:inline-block;padding:9px 16px;border:1px solid rgba(184,147,90,.65);border-radius:999px;font-size:calc(17px * var(--fs));font-weight:600;color:#FBF8F2;background:rgba(255,255,255,.03)}
+.flow li:not(:last-child)::after{content:"→";color:var(--gold);font-weight:700}
+.flow li:last-child span{background:var(--gold);color:#141414;border-color:var(--gold)}
+@media (max-width:767px){
+  .hero{padding:84px 0 56px}
+  .vf{padding:52px 18px 46px}
+  .vf .c{width:26px;height:26px}
+  .vf-top,.vf-bottom{left:30px;right:30px;font-size:11px;letter-spacing:.12em}
+  .hero .fontctl{top:12px;right:12px}
+  .hero .fontctl button{min-width:44px;height:40px;font-size:15px;padding:0 8px}
+  .flow li:not(:last-child)::after{display:none}
+}
+
+/* ---------- 패들렛 배너 ---------- */
+.padlet-sec{padding:36px 0 0}
+.padlet{display:flex;align-items:center;gap:20px;min-height:80px;padding:18px 22px;text-decoration:none;
+  background:linear-gradient(100deg,#C9A66B 0%,#B8935A 55%,#A9834B 100%);color:#141414;border-radius:16px;
+  box-shadow:0 6px 18px rgba(20,20,20,.12);transition:transform .2s ease, box-shadow .2s ease;position:relative;overflow:hidden}
+.padlet::after{content:"";position:absolute;inset:6px;border:1px solid rgba(20,20,20,.18);border-radius:11px;pointer-events:none}
+.padlet:hover,.padlet:focus-visible{transform:translateY(-4px);box-shadow:0 14px 28px rgba(20,20,20,.2)}
+.padlet-logo{flex:none;width:64px;height:64px;border-radius:14px;background:#fff;display:flex;align-items:center;justify-content:center}
+.padlet-logo img{width:36px;height:36px;display:block}
+.padlet-logo .wordmark{font-weight:800;font-size:16px;letter-spacing:-.01em;color:#141414}
+.padlet-text{flex:1;font-weight:700;font-size:calc(clamp(18px,2.4vw,22px) * var(--fs));line-height:1.45}
+.padlet-go{flex:none;font-weight:800;font-size:calc(18px * var(--fs));background:#141414;color:#F7F4EE;padding:12px 18px;border-radius:999px;white-space:nowrap}
+@media (max-width:767px){
+  .padlet{flex-wrap:wrap;gap:14px}
+  .padlet-logo{width:56px;height:56px}
+  .padlet-text{flex:1 1 calc(100% - 72px)}
+  .padlet-go{flex:1 1 100%;text-align:center}
+}
+
+/* ---------- 공통 섹션 제목 ---------- */
+.sec{padding:64px 0 0}
+.sec-head{margin-bottom:24px}
+.sec-head .en{display:block;font-size:14px;letter-spacing:.3em;color:var(--gold-dark);font-weight:700;margin-bottom:6px}
+.sec-head h2{font-family:var(--serif);font-weight:900;font-size:calc(clamp(26px,4vw,38px) * var(--fs));line-height:1.35;margin:0}
+.sec-head p{margin:10px 0 0;color:var(--ink2)}
+
+/* ---------- 미션 카드 ---------- */
+.missions{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:m}
+.missions a{display:flex;align-items:center;gap:16px;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;min-height:76px;transition:transform .2s, border-color .2s, box-shadow .2s}
+.missions a:hover,.missions a:focus-visible{transform:translateY(-2px);border-color:var(--gold);box-shadow:0 8px 20px rgba(20,20,20,.08)}
+.m-step{flex:none;font-size:13px;font-weight:700;letter-spacing:.14em;color:var(--gold-dark);width:56px;line-height:1.3}
+.m-no{flex:none;font-family:var(--serif);font-weight:900;font-size:calc(34px * var(--fs));line-height:1;color:var(--ink);min-width:52px}
+.m-title{flex:1;font-weight:700;font-size:calc(clamp(18px,2.4vw,22px) * var(--fs));line-height:1.45}
+.m-req{flex:none;font-size:15px;font-weight:800;background:var(--gold);color:#141414;padding:4px 12px;border-radius:999px}
+.m-arrow{flex:none;color:var(--gold-dark);font-weight:700}
+@media (max-width:767px){.m-step{display:none}.m-arrow{display:none}.missions a{gap:12px;padding:14px}}
+
+/* ---------- 아코디언 ---------- */
+.acc{display:grid;gap:10px}
+.acc details{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.acc summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:14px;padding:16px 20px;min-height:64px;font-weight:700;font-size:calc(clamp(18px,2.3vw,21px) * var(--fs))}
+.acc summary::-webkit-details-marker{display:none}
+.acc .step{flex:none;width:36px;height:36px;border-radius:50%;border:1.5px solid var(--gold);color:var(--gold-dark);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-weight:900;font-size:17px}
+.acc .s-title{flex:1}
+.acc .chev{flex:none;width:14px;height:14px;border-right:2.5px solid var(--ink2);border-bottom:2.5px solid var(--ink2);transform:rotate(45deg);transition:transform .2s;margin-right:4px}
+.acc details[open] .chev{transform:rotate(-135deg)}
+.acc details[open] summary{border-bottom:1px solid var(--line)}
+.acc .body{padding:16px 20px 20px 70px;color:var(--ink)}
+@media (max-width:767px){.acc .body{padding:14px 16px 18px}}
+.acc-tools{display:flex;justify-content:flex-end;margin-bottom:10px}
+.btn-ghost{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--ink2);background:transparent;color:var(--ink);font-weight:700;font-size:16px;cursor:pointer}
+
+/* ---------- 챕터 내비 ---------- */
+.chapnav{position:sticky;top:0;z-index:40;background:rgba(20,20,20,.97);border-bottom:1px solid rgba(184,147,90,.45);margin-top:64px;color:var(--ivory-text)}
+.chapnav .inner{display:flex;align-items:center;gap:12px;max-width:1200px;margin:0 auto;padding:0 16px;height:var(--nav-h)}
+.chapnav .scroller{flex:1;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity;padding:4px 2px}
+.chapnav .scroller::-webkit-scrollbar{display:none}
+.chapnav a{flex:none;scroll-snap-align:start;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 15px;border-radius:999px;border:1px solid rgba(184,147,90,.6);color:#F3EEE3;text-decoration:none;font-weight:700;font-size:16px;letter-spacing:.04em;white-space:nowrap;transition:background .2s,color .2s}
+.chapnav a:hover{background:rgba(184,147,90,.18)}
+.chapnav a.active{background:var(--gold);color:#141414;border-color:var(--gold)}
+.chapnav .fontctl button{min-width:44px;height:40px;font-size:15px;padding:0 8px;border-color:rgba(243,238,227,.55)}
+@media (min-width:1200px){.chapnav .scroller{justify-content:center}}
+@media (max-width:767px){.chapnav .fontctl{display:none}}
+
+/* ---------- 챕터 ---------- */
+.chapter{padding-top:72px;scroll-margin-top:calc(var(--nav-h) + 12px)}
+.ch-head{position:relative;padding:34px 30px 30px;margin-bottom:28px;text-align:left}
+.ch-head .c{position:absolute;width:26px;height:26px;border-color:var(--gold);border-style:solid;border-width:0}
+.ch-head .tl{top:0;left:0;border-top-width:2px;border-left-width:2px}
+.ch-head .tr{top:0;right:0;border-top-width:2px;border-right-width:2px}
+.ch-head .bl{bottom:0;left:0;border-bottom-width:2px;border-left-width:2px}
+.ch-head .br{bottom:0;right:0;border-bottom-width:2px;border-right-width:2px}
+.ch-en{display:block;font-size:15px;letter-spacing:.38em;color:var(--gold-dark);font-weight:700;margin-bottom:8px}
+.ch-head h2{font-family:var(--serif);font-weight:900;font-size:calc(clamp(26px,4.2vw,40px) * var(--fs));line-height:1.35;margin:0 0 12px}
+.ch-info{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;font-size:15px;color:var(--ink2)}
+.ch-info .exif{letter-spacing:.12em;color:var(--gold-dark);font-weight:600}
+.ch-info .range{font-weight:600}
+@media (max-width:767px){.ch-head{padding:28px 20px 24px}}
+
+/* ---------- 실습 카드 ---------- */
+.cards{display:grid;gap:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px 30px 26px;box-shadow:0 2px 0 rgba(20,20,20,.02);scroll-margin-top:calc(var(--nav-h) + 14px);position:relative}
+.card:target{border-color:var(--gold);box-shadow:0 0 0 3px rgba(184,147,90,.35)}
+.card-top{display:flex;align-items:flex-start;gap:18px;margin-bottom:14px}
+.num{flex:none;font-family:var(--serif);font-weight:900;font-size:calc(clamp(44px,6vw,60px) * var(--fs));line-height:.95;color:var(--ink);position:relative;padding-bottom:10px}
+.num::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:2px;background:var(--gold)}
+.card-head{flex:1;min-width:0}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+.badge{display:inline-block;font-size:15px;font-weight:700;line-height:1.2;padding:6px 12px;border-radius:999px;border:1.5px solid transparent}
+.b-must{background:var(--gold);color:#141414}
+.b-rec{background:#1F3A5F;color:#fff}
+.b-alt{background:#0E6A6A;color:#fff}
+.b-sup{background:#454545;color:#fff}
+.b-demo{background:#5B3E8C;color:#fff}
+.b-rev{background:transparent;color:var(--ink);border-color:var(--ink)}
+.card h3{font-family:var(--serif);font-weight:700;font-size:calc(clamp(22px,3.5vw,30px) * var(--fs));line-height:1.4;margin:0}
+.purpose{margin:0 0 14px;font-weight:600;color:var(--ink2)}
+.prep{display:flex;gap:10px;align-items:flex-start;background:var(--ivory);border-radius:10px;padding:12px 14px;margin-bottom:16px}
+.label{flex:none;font-size:15px;font-weight:800;color:var(--gold-dark);letter-spacing:.04em;padding-top:3px;white-space:nowrap}
+.prompt-wrap{position:relative}
+.prompt-label{display:flex;align-items:center;justify-content:space-between;font-size:15px;font-weight:800;color:var(--ink2);letter-spacing:.06em;margin-bottom:8px}
+.prompt-label .exif{font-weight:600;color:var(--gold-dark);letter-spacing:.1em;font-size:13px}
+.prompt{background:var(--beige);border:1px solid var(--beige-line);border-left:4px solid var(--gold);border-radius:10px;padding:18px 20px;
+  font-size:calc(clamp(18px, 2.4vw, 22px) * var(--fs));line-height:1.85;white-space:pre-wrap;color:var(--ink);margin:0;font-family:var(--sans)}
+.copy-btn{display:block;width:100%;max-width:420px;margin:14px auto 0;min-height:58px;border:0;border-radius:12px;cursor:pointer;
+  background:var(--green);color:#fff;font-size:calc(21px * var(--fs));font-weight:800;letter-spacing:.02em;transition:background .2s, transform .1s;box-shadow:0 3px 0 rgba(0,0,0,.15)}
+.copy-btn:hover{filter:brightness(1.06)}
+.copy-btn:active{transform:translateY(2px);box-shadow:none}
+.copy-btn.done{background:var(--red)}
+.check{display:flex;gap:10px;align-items:flex-start;margin-top:18px;padding-top:16px;border-top:1px dashed var(--line)}
+@media (max-width:767px){
+  .card{padding:22px 18px 20px;border-radius:14px}
+  .card-top{gap:14px}
+  .prompt{padding:14px 14px}
+  .copy-btn{max-width:none}
+  .prep,.check{flex-direction:column;gap:2px}
+}
+
+/* ---------- 푸터 ---------- */
+footer{background:var(--charcoal);color:var(--ivory-text);margin-top:96px;padding:48px 0 110px;text-align:center}
+footer .brand{font-family:var(--serif);font-weight:700;font-size:calc(20px * var(--fs));margin-bottom:8px}
+footer a{color:var(--gold-light);font-weight:700;text-underline-offset:4px}
+footer .small{font-size:15px;color:#CFC8BA;margin-top:14px;letter-spacing:.06em}
+
+/* ---------- TOP / 토스트 ---------- */
+.top-btn{position:fixed;right:20px;bottom:20px;width:60px;height:60px;border-radius:50%;background:var(--charcoal);color:var(--gold-light);border:2px solid var(--gold);
+  font-weight:800;font-size:16px;letter-spacing:.06em;cursor:pointer;z-index:60;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s, transform .25s, visibility .25s;box-shadow:0 6px 16px rgba(0,0,0,.25)}
+.top-btn.show{opacity:1;visibility:visible;transform:none}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:#141414;color:#fff;border:1px solid var(--gold);padding:14px 22px;border-radius:12px;
+  font-weight:700;font-size:18px;line-height:1.5;z-index:70;opacity:0;visibility:hidden;transition:opacity .25s, transform .25s, visibility .25s;max-width:calc(100% - 120px);text-align:center;box-shadow:0 10px 26px rgba(0,0,0,.3)}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+@media (max-width:767px){.toast{left:16px;right:96px;transform:translateY(20px);max-width:none}.toast.show{transform:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="hero" id="top">
+  <div class="fontctl" role="group" aria-label="글자 크기 조절">
+    <button type="button" data-fs="1" aria-pressed="true">가</button>
+    <button type="button" data-fs="1.15" aria-pressed="false">가+</button>
+    <button type="button" data-fs="1.3" aria-pressed="false">가++</button>
+  </div>
+  <div class="wrap">
+    <div class="vf">
+      <span class="c tl"></span><span class="c tr"></span><span class="c bl"></span><span class="c br"></span>
+      <div class="vf-top" aria-hidden="true"><span class="rec"><i></i>REC</span><span>PORTRAIT · 3:4</span></div>
+      <span class="eyebrow">PARANGTTEUL CITIZEN COLLEGE</span>
+      <h1>AI로 만드는<br>인생 프로필 사진</h1>
+      <p class="sub">오늘 카톡 프사가 바뀝니다</p>
+      <div class="goldline" aria-hidden="true"></div>
+      <ul class="meta">
+        <li><strong>일시</strong>2026년 12월 21일(월) 14:00~16:00</li>
+        <li><strong>장소</strong>환동해지역혁신원 파랑뜰 시민대학</li>
+        <li><strong>강사</strong>AI콘텐츠마케팅연구소 유쌤클래스 김유성 소장</li>
+      </ul>
+      <ol class="flow" aria-label="오늘의 흐름">
+        <li><span>스마트폰 촬영</span></li>
+        <li><span>AI 보정</span></li>
+        <li><span>맞춤 스타일</span></li>
+        <li><span>프로필 적용</span></li>
+      </ol>
+      <div class="vf-bottom" aria-hidden="true"><span>f/1.8 · 85mm · ISO 100</span><span>1/125s · AWB</span></div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="padlet-sec" aria-label="패들렛 공유">
+    <div class="wrap">
+      <a class="padlet" href="https://padlet.com/yu_ssam/337" target="_blank" rel="noopener noreferrer">
+        <span class="padlet-logo"><img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/padlet.svg" alt="padlet" width="36" height="36" onerror="this.outerHTML='&lt;span class=&quot;wordmark&quot;&gt;padlet&lt;/span&gt;'"></span>
+        <span class="padlet-text">완성한 프로필 사진을 패들렛에 공유해 주세요</span>
+        <span class="padlet-go">패들렛 바로가기 →</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="mission-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="en">TODAY'S MISSION</span>
+        <h2 id="mission-title">오늘의 현장 실습 5가지 미션</h2>
+        <p>카드를 누르면 해당 실습으로 바로 이동합니다.</p>
+      </div>
+      <ol class="missions" id="missions"></ol>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="safety-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="en">BEFORE YOU START</span>
+        <h2 id="safety-title">교육생 준비와 안전수칙</h2>
+      </div>
+      <div class="acc-tools"><button type="button" class="btn-ghost" id="accToggle">모두 펼치기</button></div>
+      <div class="acc" id="safety"></div>
+    </div>
+  </section>
+
+  <nav class="chapnav" aria-label="챕터 이동">
+    <div class="inner">
+      <div class="scroller" id="chapnav"></div>
+      <div class="fontctl" role="group" aria-label="글자 크기 조절">
+        <button type="button" data-fs="1" aria-pressed="true">가</button>
+        <button type="button" data-fs="1.15" aria-pressed="false">가+</button>
+        <button type="button" data-fs="1.3" aria-pressed="false">가++</button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="wrap" id="chapters"></div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="brand">AI콘텐츠마케팅연구소 유쌤클래스</div>
+    <a href="https://www.yussamclass.com" target="_blank" rel="noopener noreferrer">www.yussamclass.com</a>
+    <div class="small">f/1.8 · 85mm · ISO 100 — AI 인생 프로필 사진 실습 프롬프트 80종</div>
+  </div>
+</footer>
+
+<button type="button" class="top-btn" id="topBtn" aria-label="맨 위로 이동">TOP</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* ===== 챕터 데이터 ===== */
+const CHAPTERS = [
+  { id: "ch01", no: "01", title: "스마트폰 촬영 및 원본 사진 분석", from: 1, to: 5, exif: "f/2.2 · 26mm · ISO 100" },
+  { id: "ch02", no: "02", title: "자연스러운 인물 사진 기본 보정", from: 6, to: 11, exif: "f/1.8 · 50mm · ISO 100" },
+  { id: "ch03", no: "03", title: "다양한 배경 변경", from: 12, to: 19, exif: "f/2.0 · 85mm · ISO 200" },
+  { id: "ch04", no: "04", title: "의상 및 색상 변경", from: 20, to: 27, exif: "f/2.8 · 70mm · ISO 100" },
+  { id: "ch05", no: "05", title: "조명 및 촬영 구도 변경", from: 28, to: 35, exif: "f/1.8 · 85mm · ISO 100" },
+  { id: "ch06", no: "06", title: "전문 사진관 및 인물 화보", from: 36, to: 43, exif: "f/4.0 · 105mm · ISO 100" },
+  { id: "ch07", no: "07", title: "감성·취미·사계절 프로필", from: 44, to: 53, exif: "f/1.4 · 35mm · ISO 200" },
+  { id: "ch08", no: "08", title: "일러스트 및 예술 작품 변환", from: 54, to: 58, exif: "f/5.6 · 50mm · ISO 100" },
+  { id: "ch09", no: "09", title: "사진 복원 및 참조 이미지 활용", from: 59, to: 64, exif: "f/8.0 · 60mm · ISO 100" },
+  { id: "ch10", no: "10", title: "결과물 부분 수정 및 인물 일관성 유지", from: 65, to: 74, exif: "f/2.0 · 85mm · ISO 100" },
+  { id: "ch11", no: "11", title: "사진 비율·프로필 패키지·최종 검토", from: 75, to: 80, exif: "f/1.8 · 85mm · ISO 100" }
+];
+
+/* ===== 오늘의 현장 미션 ===== */
+const MISSIONS = [
+  { no: "06", title: "화사한 자연광 기본 보정", must: true },
+  { no: "12", title: "연회색 스튜디오 배경", must: false },
+  { no: "20", title: "단정한 정장 의상", must: false },
+  { no: "50", title: "겨울 감성 프로필", must: false },
+  { no: "75", title: "카카오톡 1:1 적용", must: true }
+];
+
+/* ===== 교육생 준비와 안전수칙 (문서 원문 7단계) ===== */
+const SAFETY = [
+  {
+    "title": "카메라 설정과 짝 촬영 준비",
+    "text": "스마트폰 카메라 렌즈를 닦고 3:4 또는 기기 표기의 4:3 비율, 가능한 높은 해상도, 격자를 설정합니다. 뷰티·필터는 끄고 카메라 눈높이, 창가 45도 빛, 충분한 여백을 활용합니다. 짝 촬영에는 촬영·전송 동의를 받고 상대 사진은 전달 후 삭제합니다."
+  },
+  {
+    "title": "AI 서비스 로그인과 데이터 설정",
+    "text": "챗GPT 또는 제미나이에 로그인합니다. 앱/웹 데이터 활용 설정을 확인하고 가능한 경우 모델 개선용 데이터 사용을 끕니다. 서비스·버전별 메뉴 차이가 있으며 설정을 꺼도 업로드 데이터의 비저장·삭제를 보장하지 않습니다."
+  },
+  {
+    "title": "개인정보와 사진 권한 확인",
+    "text": "본인 사진과 이용 권한 있는 자료만 사용합니다. 타인 얼굴·이름·주소·신분증 등 민감정보가 사진에 보이지 않는지 업로드 전에 직접 확인합니다. 얼굴 업로드가 부담스러우면 뒷모습이나 소품·풍경을 사용합니다."
+  },
+  {
+    "title": "사진 첨부와 프롬프트 입력",
+    "text": "AI 대화창의 첨부 기능으로 사진을 선택하고, 해당 실습의 “복사할 프롬프트” 전체를 복사해 입력합니다. 이미지 편집 지원 여부와 결과를 직접 확인합니다. 텍스트 분석형 프롬프트는 이미지 생성 없이 사용합니다."
+  },
+  {
+    "title": "원본과 결과 비교 후 수정",
+    "text": "원본과 결과를 비교하고 원하는 경우 수정 프롬프트를 한 번 적용합니다. 얼굴·피부·머리카락이 달라지면 최초 원본에서 다시 시작하거나 더 자연스러운 사진을 선택합니다. 같은 얼굴, 정확한 비율, 잃어버린 디테일 복원을 AI가 보장하지 않습니다."
+  },
+  {
+    "title": "완성본 저장과 비율 확인",
+    "text": "완성본을 갤러리에 별도 저장합니다. 카카오톡 원형 미리보기와 실제 사진 비율을 확인하고 갤러리 자르기를 사용합니다. 생성 한도에 도달하면 원본 또는 이전에 저장한 사진을 사용합니다."
+  },
+  {
+    "title": "카카오톡 프로필 적용",
+    "text": "카카오톡에서 내 프로필 → 편집 → 사진 선택 → 원형 확인 → 저장(앱 버전에 따라 메뉴명 다름). 신분증·공식 증명 용도로 사용하지 않으며 임시 단톡방 공유는 원하는 분만 참여합니다."
+  }
+];
+
+/* ===== 실습 프롬프트 80종 (문서 원문 그대로) ===== */
+const PRACTICES = [
+  {
+    "no": "01",
+    "title": "내 스마트폰 카메라 촬영 도우미",
+    "tag": "현장 지원",
+    "purpose": "기종별 카메라 설정을 쉽게 안내받기",
+    "prep": "스마트폰 기종명 (사진 첨부 불필요)",
+    "prompt": "당신은 40~60대 스마트폰 초보자를 돕는 친절한 사진 촬영 강사입니다. 먼저 저에게 스마트폰 제조사와 모델명(모르면 안드로이드인지 아이폰인지), 촬영 목적을 한 번씩 질문해 주세요. 답변을 받은 뒤 기본 카메라에서 3:4 또는 4:3 비율, 가능한 높은 해상도, 격자, 필터·뷰티 끄기, 인물 모드, 2배 줌, 초점과 노출 조절, 타이머 설정을 쉬운 말로 차례대로 안내해 주세요. 기종에 따라 기능을 지원하지 않거나 메뉴 위치가 다르면 추측하지 말고 화면에 보이는 메뉴를 물어보세요. 한 단계마다 제가 완료했다고 답할 때 다음 단계로 넘어가 주세요. 마지막에는 창가 45도 자연광, 눈높이, 바스트샷, 편안한 미소로 찍는 법을 알려 주세요.",
+    "check": "기기에서 실제 해당 설정을 확인했는지 점검합니다."
+  },
+  {
+    "no": "02",
+    "title": "좋은 원본 사진 선택",
+    "tag": "현장 지원",
+    "purpose": "본인 사진 중 AI 편집용 원본 고르기",
+    "prep": "본인 촬영 사진 2~3장",
+    "prompt": "첨부한 사진은 모두 제 사진입니다. 사진의 외모를 평가하거나 점수를 매기지 말고 촬영 품질만 비교해 주세요. 첨부 순서대로 1번, 2번, 3번처럼 구분하고 얼굴 초점·흔들림, 눈 감김, 얼굴을 비추는 빛, 구도, 머리 위 여백, 배경 단순함을 확인해 주세요. 자연스러운 표정과 선명함을 기준으로 AI 프로필 편집에 적합한 한 장을 추천하고 이유를 세 문장으로 설명해 주세요. 사진이 한 장뿐이라면 개선할 촬영 각도나 조명을 두 가지만 알려 주세요. 이미지는 수정하지 마세요.",
+    "check": "눈이 선명하고 얼굴이 잘 보이는 사진을 선정합니다."
+  },
+  {
+    "no": "03",
+    "title": "AI 원본 품질 검사",
+    "tag": "현장 지원",
+    "purpose": "편집 전에 사진의 기술적 적합성 확인",
+    "prep": "본인 원본 1장(민감정보 사전 제거)",
+    "prompt": "당신은 초보자를 돕는 인물 사진 검수 전문가입니다. 첨부한 원본 사진에서 초점, 흔들림, 노출, 얼굴과 머리 잘림, 안경 반사, 강한 그림자, 배경 혼잡도를 기술적으로만 점검해 주세요. 이름·주소·신분증·타인 얼굴 등의 노출 가능성도 확인하고 문제 영역은 구체적으로 지적해 주세요. 외모의 매력도를 평가하지 말고, ① 바로 편집 가능 ② 일부 보완 후 사용 ③ 다시 촬영 추천 중 하나와 이유를 제시해 주세요. 재촬영이 필요하면 쉬운 개선 방법 2가지를 제시하고 이미지는 생성하지 마세요. 사진만으로 알 수 없는 정보는 추측하지 마세요.",
+    "check": "AI 답변은 참고용입니다. 개인정보가 드러나는 사진은 업로드 전에 직접 점검하고 필요한 경우 사용하지 않습니다."
+  },
+  {
+    "no": "04",
+    "title": "AI 사진작가 스타일 컨설팅",
+    "tag": "복습",
+    "purpose": "사진 기술과 목적에 맞는 스타일 제안",
+    "prep": "본인 원본 1장",
+    "prompt": "당신은 인물 사진작가이자 스타일링 도우미입니다. 첨부 사진의 조명·구도·시선·배경과 의상의 색 조화 및 자연스러운 표정만 분석해 주세요. 먼저 활용 목적을 카카오톡, SNS, 모임 소개, 개인 소장 중 질문하고 답을 기다려 주세요. 답변에 맞춰 배경, 의상, 조명, 구도, 비율이 서로 다른 스타일 3개를 간단한 표로 추천하세요. 각 추천의 촬영 또는 보정 이유와 예상 장점을 한 문장씩 말해 주세요. 외모에 점수를 매기거나 나이·직업·성격을 추정하지 말고, 제가 선택할 때까지 이미지를 생성하지 마세요.",
+    "check": "추천안 중 원하는 스타일을 선택하고 해당 실습 번호로 이동합니다."
+  },
+  {
+    "no": "05",
+    "title": "짝 촬영 20장 미션 코치",
+    "tag": "강사 시연",
+    "purpose": "실제 촬영으로 표정과 각도를 확보",
+    "prep": "사진 불필요",
+    "prompt": "당신은 스마트폰 사진 촬영 강사입니다. 2인 1조로 서로 20장씩 촬영할 수 있는 22분 미션을 안내해 주세요. 정면 5장, 몸을 45도 돌린 자세 5장, 자연스러운 미소 5장, 창가와 흰 종이 반사판을 활용한 5장으로 나누고 촬영자·모델 역할 교대 시간을 포함해 주세요. 카메라 눈높이, 배경과 적당한 거리, 얼굴 초점, 머리 위 여백, 강한 역광 및 디지털 과확대 피하기를 안내해 주세요. 촬영 동의와 사진 전달 후 삭제도 안내해 주세요. 이미지 생성은 하지 마세요.",
+    "check": "1인당 사진 20장 이상. 실제 촬영을 우선하고 시간이 부족하면 AI 질문 없이 강사 안내를 따릅니다."
+  },
+  {
+    "no": "06",
+    "title": "화사한 자연광 기본 보정",
+    "tag": "현장 필수",
+    "purpose": "얼굴과 배경을 유지한 자연스러운 밝기 보정",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n배경과 옷차림, 포즈, 촬영 구도는 그대로 두고 조명과 색감만 보정해 주세요. 창가에서 부드러운 자연광을 받은 것처럼 얼굴의 어두운 부분을 자연스럽게 밝히고, 과도한 노란색·푸른색 기운을 줄여 실제 피부색에 가깝게 정돈해 주세요. 눈과 입 주변은 선명하되 피부의 모공과 주름은 유지하고, 밝은 부분이 하얗게 날아가지 않도록 조절해 주세요. 원본 비율을 유지해 주세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "원본과 동일 인물로 보이고 얼굴만 지나치게 밝거나 하얗지 않은지 확인합니다."
+  },
+  {
+    "no": "07",
+    "title": "화이트밸런스 색온도 보정",
+    "tag": "복습",
+    "purpose": "노란색·푸른색 치우침만 개선",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n조명으로 인해 피부와 흰색 의상에 생긴 노란색 또는 파란색 색 치우침만 자연스럽게 정돈해 주세요. 원본 사진에서 중립색으로 보이는 부분을 참고하되 실제 피부색은 바꾸지 마세요. 밝기, 배경, 의상, 표정, 구도와 비율은 유지하고 과도하게 차갑거나 따뜻하게 만들지 마세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "흰 부분과 피부색이 자연스럽고 다른 색이 새로 생기지 않는지 확인합니다."
+  },
+  {
+    "no": "08",
+    "title": "얼굴 그림자와 노출 개선",
+    "tag": "복습",
+    "purpose": "역광 및 어두운 얼굴의 디테일 보존",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n얼굴의 어두운 그림자만 부드럽게 들어 올리고 이미 밝은 부분은 하얗게 날아가지 않도록 명암을 조절해 주세요. 배경이 너무 밝으면 기존 디테일을 가능한 범위에서 유지해 주세요. 눈 주변 밝기와 턱 아래 그림자를 자연스럽게 조절하되 평평한 조명이나 과도한 HDR 느낌은 피하고 현재 비율을 유지해 주세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "눈과 머리카락의 디테일, 얼굴의 자연스러운 입체감을 확인합니다."
+  },
+  {
+    "no": "09",
+    "title": "선명도 자연스럽게 높이기",
+    "tag": "복습",
+    "purpose": "초점이 약한 사진의 미세한 선명도 개선",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n기존 사진의 눈과 머리카락, 옷감의 실제로 보이는 디테일을 중심으로 선명도를 약하게 정돈해 주세요. 흐릿한 부분을 새로운 얼굴 특징으로 추정해 그려 넣지 말고 확인되지 않는 디테일은 자연스럽게 남겨 주세요. 인공적인 테두리나 과도한 샤프닝, 피부 질감 과강조 없이 현재 색감과 배경을 유지해 주세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "선이 인위적으로 날카롭거나 얼굴 생김새가 달라지지 않았는지 확인합니다."
+  },
+  {
+    "no": "10",
+    "title": "자연스러운 피부 톤 정리",
+    "tag": "복습",
+    "purpose": "피부의 색 차이와 과한 광택만 완화",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n조명으로 인한 지나친 광택과 얼굴 일부의 과도한 색 치우침만 부드럽게 정리해 주세요. 실제 피부색, 주름, 점, 모공, 주근깨, 표정선을 그대로 유지하고 주름을 지우거나 얼굴을 작게 만들지 마세요. 화장 효과를 추가하지 말고 실제 촬영에서 노출과 색을 조금 정리한 정도로 표현해 주세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "원본 인물의 실제 나이와 피부 질감이 남았는지 확인합니다."
+  },
+  {
+    "no": "11",
+    "title": "저조도 사진 노이즈 완화",
+    "tag": "복습",
+    "purpose": "입자와 색 노이즈만 줄이기",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n어두운 환경에서 촬영한 원본의 불규칙한 색 노이즈와 거친 디지털 입자만 완화해 주세요. 눈썹, 머리카락, 옷감의 실제 디테일과 피부 질감은 보존하고 배경과 밝기를 무리하게 새로 만들지 마세요. 원본에 없는 세부 사항을 추가하지 않고 자연스러운 디지털 사진처럼 정리해 주세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "피부가 플라스틱처럼 뭉개지거나 얼굴 특징이 달라지지 않았는지 확인합니다."
+  },
+  {
+    "no": "12",
+    "title": "연회색 스튜디오 배경",
+    "tag": "현장 추천",
+    "purpose": "사진관 같은 단색 배경",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n배경만 밝은 연회색의 매끈한 전문 사진관 배경으로 바꿔 주세요. 배경에는 아주 부드러운 명암 그라데이션을 넣고 그림자는 자연스럽게 처리해 주세요. 원본의 얼굴, 머리카락, 옷, 액세서리, 자세와 표정은 유지해 주세요. 머리카락 경계에 잘린 부분이나 하얀 테두리가 없도록 하고 바스트샷 중심의 구도를 유지해 주세요. 원본 비율을 유지해 주세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "머리카락과 어깨 경계가 자연스럽고 배경만 바뀌었는지 확인합니다."
+  },
+  {
+    "no": "13",
+    "title": "따뜻한 베이지 스튜디오 배경",
+    "tag": "현장 추천",
+    "purpose": "부드럽고 친근한 단색 프로필",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n배경만 은은한 크림 베이지 색상의 깔끔한 배경지로 바꿔 주세요. 차분하고 편안한 분위기를 만들되 노란색이나 붉은색이 얼굴을 덮지 않도록 해 주세요. 배경은 무늬와 소품 없이 단순하게 하고 인물의 기존 옷과 표정, 머리카락 경계는 그대로 살려 주세요. 원본 비율을 유지해 주세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "얼굴이 배경과 자연스럽게 구분되고 피부가 노랗게 변하지 않았는지 확인합니다."
+  },
+  {
+    "no": "14",
+    "title": "고급 네이비 스튜디오 배경",
+    "tag": "복습",
+    "purpose": "신뢰감 있고 차분한 인물 사진",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n배경만 깊고 차분한 네이비 그라데이션으로 바꿔 주세요. 배경이 인물보다 어둡고 부드럽게 흐려 보이게 하되 검은 머리카락과 어두운 옷이 배경과 섞이지 않도록 자연스럽게 분리해 주세요. 원본의 옷차림과 표정, 얼굴 방향을 유지해 주세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "얼굴과 머리카락이 잘 보이고 어둡게 묻히지 않았는지 확인합니다."
+  },
+  {
+    "no": "15",
+    "title": "햇살이 드는 카페 배경",
+    "tag": "현장 추천",
+    "purpose": "따뜻한 일상형 프로필",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n배경만 햇살이 드는 조용한 카페 창가로 바꿔 주세요. 부드러운 우드톤과 따뜻한 베이지 색감을 사용하고 멀리 있는 테이블과 창문은 자연스럽게 흐리게 처리해 주세요. 다른 사람, 상표, 간판은 나오지 않게 하고 배경의 빛 방향이 원본 인물의 빛과 어색하지 않게 해 주세요. 얼굴·옷·표정은 원본 그대로 유지해 주세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "카페보다 인물에게 먼저 시선이 가는지 확인합니다."
+  },
+  {
+    "no": "16",
+    "title": "초록빛 숲과 정원 배경",
+    "tag": "복습",
+    "purpose": "편안하고 건강한 자연형 프로필",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n배경만 푸른 나뭇잎과 부드러운 햇살이 있는 정원 산책길로 변경해 주세요. 배경은 인물 사진에서 자연스러운 얕은 심도로 흐려지게 하고, 너무 강렬한 초록색 반사가 얼굴에 생기지 않도록 해 주세요. 실제 풍경처럼 표현하되 원본 인물의 옷, 얼굴, 포즈는 바꾸지 마세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "얼굴과 주변 녹색의 조화, 머리카락 경계를 확인합니다."
+  },
+  {
+    "no": "17",
+    "title": "잔잔한 바다 배경",
+    "tag": "복습",
+    "purpose": "개방감 있는 감성 프로필",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n배경만 잔잔한 바다와 은은한 하늘이 보이는 해변 풍경으로 교체해 주세요. 수평선이 기울지 않게 정리하고, 바다와 하늘은 흐릿하게 표현하여 인물을 부각해 주세요. 강한 역광, 과장된 노을, 과도한 파란 피부색 없이 원본 인물의 밝기와 자연스럽게 어울리도록 해 주세요. 얼굴과 옷, 표정은 변경하지 마세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "수평선과 조명, 인물 경계를 확인합니다."
+  },
+  {
+    "no": "18",
+    "title": "고급 호텔 라운지 배경",
+    "tag": "복습",
+    "purpose": "세련되고 단정한 공간 배경",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n배경만 조용하고 고급스러운 호텔 라운지 느낌으로 바꿔 주세요. 차분한 우드와 대리석, 은은한 간접 조명을 사용하고 실제 브랜드 표시와 타인은 나타나지 않게 해 주세요. 인물의 빛 방향을 고려하여 배경의 조명을 조화시키고 소품은 흐리게 처리해 인물에게 초점을 맞춰 주세요. 기존 의상과 포즈, 비율을 유지하세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "배경이 실제 방문을 증명하는 사진이 아님을 인식하고 인물 경계를 확인합니다."
+  },
+  {
+    "no": "19",
+    "title": "도서관과 서재 배경",
+    "tag": "복습",
+    "purpose": "독서인·강사 소개용 차분한 배경",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n배경만 나무 책장이 있는 밝고 조용한 서재로 변경해 주세요. 책장은 얕은 심도로 부드럽게 흐리게 표현하고, 가짜 책 제목·기관 로고·실제 도서관 간판을 만들지 마세요. 기존 조명과 어울리게 촬영한 느낌을 살리고 얼굴과 의상, 포즈는 그대로 유지해 주세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "책장보다 인물에 시선이 집중되는지 확인합니다."
+  },
+  {
+    "no": "20",
+    "title": "단정한 정장 의상으로 변경",
+    "tag": "현장 추천",
+    "purpose": "모임 소개·명함용 단정한 의상",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n배경, 얼굴, 헤어스타일과 자세는 바꾸지 말고 옷차림만 변경해 주세요. 인물에게 잘 어울리는 진한 네이비 또는 차콜 계열 재킷과 깔끔한 밝은 셔츠를 입혀 주세요. 실제 원단의 결, 자연스러운 옷 주름과 어깨선이 보이도록 하고 기존 체형을 바꾸지 마세요. 의상 외 요소는 유지해 주세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "목·어깨·재킷 경계, 체형 변화 여부를 확인합니다."
+  },
+  {
+    "no": "21",
+    "title": "편안한 니트 의상으로 변경",
+    "tag": "복습",
+    "purpose": "친근한 일상용 니트 스타일",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n옷차림만 부드러운 크림색 또는 연한 베이지의 고급 니트로 바꿔 주세요. 촘촘한 니트 원단의 자연스러운 질감과 주름을 살리고 목선과 어깨선이 원래 체형에 맞도록 해 주세요. 얼굴, 표정, 자세, 배경, 헤어스타일은 바꾸지 마세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "니트가 실제로 입은 것처럼 보이고 체형을 변경하지 않았는지 확인합니다."
+  },
+  {
+    "no": "22",
+    "title": "깔끔한 셔츠 의상으로 변경",
+    "tag": "복습",
+    "purpose": "깔끔하고 세련된 일상용 프로필",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n옷차림만 깨끗한 흰색 또는 연한 하늘색 셔츠로 바꿔 주세요. 셔츠의 자연스러운 칼라와 단추, 주름을 표현하고 원래 체형과 목의 길이를 유지해 주세요. 얼굴, 헤어스타일, 표정, 배경은 유지하며 과도한 패션 화보 느낌은 피해주세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "셔츠 칼라와 목 주변이 부자연스럽지 않은지 확인합니다."
+  },
+  {
+    "no": "23",
+    "title": "우아한 한복 의상",
+    "tag": "복습",
+    "purpose": "전통 의상으로 변경",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n옷차림만 절제된 색상의 한국 전통 한복으로 바꿔 주세요. 본인의 취향에 어울리는 단정한 실루엣, 실제 원단처럼 자연스러운 주름, 과하지 않은 전통 색감을 표현해 주세요. 목과 어깨에 자연스럽게 맞춰 주되 체형이나 포즈를 변경하지 마세요. 머리 장식과 배경은 임의 변경하지 마세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "실제 의상과 유사한 목선과 어깨선인지 확인합니다."
+  },
+  {
+    "no": "24",
+    "title": "세련된 캐주얼 의상",
+    "tag": "복습",
+    "purpose": "편안한 평상복 프로필",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n옷차림만 밝은 면 셔츠 또는 단정한 가벼운 카디건 조합으로 변경해 주세요. 화려한 패턴이나 상표를 피하고 부드러운 원단 질감과 자연스러운 주름을 살려 주세요. 현재 목선과 어깨선, 체형, 얼굴과 배경은 그대로 두고 활동적이면서 차분한 느낌을 표현해 주세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "옷이 실제 체형에 자연스럽게 맞는지 확인합니다."
+  },
+  {
+    "no": "25",
+    "title": "의상 색상만 변경",
+    "tag": "복습",
+    "purpose": "동일 디자인의 색만 변경",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n기존 의상의 디자인, 원단, 목선, 단추, 주름, 어깨선과 길이를 유지하고 색상만 네이비로 바꿔 주세요. 실제 원단의 명암과 반사광이 자연스럽도록 하고 피부와 배경에 색이 번지지 않게 해 주세요. 액세서리와 얼굴은 그대로 두고 비율도 유지하세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "디자인이 바뀌지 않고 색상만 변경되었는지 확인합니다. 원하는 색을 네이비 대신 입력할 수 있습니다."
+  },
+  {
+    "no": "26",
+    "title": "스카프 포인트 스타일",
+    "tag": "복습",
+    "purpose": "소품만 한 가지 추가",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n원래 옷차림 위에 얼굴 색과 자연스럽게 어울리는 차분한 베이지 또는 버건디 스카프 한 개만 추가해 주세요. 실제 천처럼 가볍게 접힌 원단과 자연스러운 목 주변 그림자를 표현하고 얼굴 및 목을 가리지 마세요. 머리 모양, 체형, 기존 배경과 옷은 바꾸지 말아 주세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "목 주변이 부자연스럽지 않고 소품만 바뀌었는지 확인합니다."
+  },
+  {
+    "no": "27",
+    "title": "고급 재킷 포인트",
+    "tag": "복습",
+    "purpose": "현재 의상 위에 단정한 재킷 추가",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n기존 상의 위에 자연스럽게 맞는 진한 차콜 재킷만 추가해 주세요. 원래 상의의 색과 칼라는 살리고 어깨와 팔의 위치, 체형은 바꾸지 마세요. 과장된 패션 체형, 로고, 가짜 단추는 피하고 자연스러운 원단 질감과 실제 옷 주름을 표현해 주세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "원본보다 어깨가 넓어지거나 체형이 바뀌지 않았는지 확인합니다."
+  },
+  {
+    "no": "28",
+    "title": "얼굴 중심 클로즈업",
+    "tag": "복습",
+    "purpose": "눈과 표정 중심의 확대 구도",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n원래 사진을 얼굴 중심의 클로즈업 샷으로 구도를 바꿔 주세요. 얼굴과 머리 전체를 자연스럽게 유지하며 눈이 중심이 되도록 필요한 경우 원본 영역을 자르세요. 얼굴을 늘리거나 새로 그리지 않고 양옆과 머리 위에 여유를 남겨 주세요. 카카오톡용 1:1 비율로 요청하되 원형 잘림도 고려해 주세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "얼굴이 과하게 확대되지 않았는지 확인합니다. 단순 자르기는 갤러리 기능이 더 적합할 수 있습니다."
+  },
+  {
+    "no": "29",
+    "title": "가슴 위 바스트 샷",
+    "tag": "복습",
+    "purpose": "명함·소개에 맞는 상반신 구도",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n머리 전체와 가슴 위가 보이는 바스트 샷으로 재구성해 주세요. 시선은 원본대로 유지하고 머리 위와 어깨 주변에 여백을 남겨 주세요. 배경은 필요한 만큼만 확장하고 원본에 없는 몸을 새로 만들지 마세요. 3:4 세로형으로 정돈하며 인물 비율을 늘리지 마세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "원본의 상반신 영역을 이용했는지 확인합니다."
+  },
+  {
+    "no": "30",
+    "title": "허리 위 웨이스트 샷",
+    "tag": "복습",
+    "purpose": "상반신이 포함된 원본의 세로 구도",
+    "prep": "허리 위까지 촬영된 본인 사진",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n첨부한 허리 위까지 촬영된 원본 사진에서 머리와 상체가 자연스럽게 보이는 웨이스트 샷을 구성해 주세요. 머리 위 여백과 몸의 중심을 정돈하고, 손과 팔이 원래 사진에 보이는 범위를 유지해 주세요. 4:5로 재구성하되 몸을 늘이거나 존재하지 않는 신체를 만들어 내지 마세요. 원본이 얼굴 사진뿐이면 허리까지 촬영한 사진을 요청하고 제작하지 마세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "허리 이상이 실제 촬영된 사진인지 확인합니다."
+  },
+  {
+    "no": "31",
+    "title": "전신 풀 샷",
+    "tag": "복습",
+    "purpose": "전신 원본을 활용한 패션 프로필",
+    "prep": "머리부터 발까지 담긴 본인 원본 사진",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n실제 전신이 보이는 원본 사진을 활용하여 4:5 세로 전신 인물 사진으로 정돈해 주세요. 머리 위와 발 아래 여백을 확보하고 수직선과 인물의 균형을 맞춰 주세요. 몸과 다리 길이, 체형, 발과 손의 위치는 변경하지 말아 주세요. 원본에 전신이 없다면 전신 사진 첨부를 요청해 주세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "머리와 발이 잘리지 않고 실제 체형을 유지하는지 확인합니다."
+  },
+  {
+    "no": "32",
+    "title": "부드러운 소프트박스 조명",
+    "tag": "복습",
+    "purpose": "사진관의 은은한 확산광 느낌",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n대형 소프트박스 조명이 얼굴의 약간 앞쪽과 옆에서 비추는 듯한 부드러운 확산광을 표현해 주세요. 강한 그림자만 완화하고 얼굴의 입체감과 피부 질감은 살려 주세요. 눈에 과도한 반짝임을 추가하지 않고 기존 배경·의상 및 구도를 유지해 주세요. 실제 장비를 사용했다는 설명이나 글자는 추가하지 마세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "하이라이트와 그림자가 부드럽고 피부가 과하게 밝지 않은지 확인합니다."
+  },
+  {
+    "no": "33",
+    "title": "렘브란트 인물 조명",
+    "tag": "복습",
+    "purpose": "측면 명암을 통해 깊이감 표현",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n얼굴 한쪽을 위쪽 45도 방향의 부드러운 주요 광원으로 비춘 듯 표현해 주세요. 반대쪽 볼에는 자연스러운 작은 빛의 영역과 부드러운 그림자가 느껴지도록 하되 실제 얼굴 형태를 재조각하지 마세요. 눈은 또렷하게, 어두운 영역의 디테일은 살리고 배경과 옷은 유지해 주세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "빛의 방향이 자연스럽고 그림자가 너무 강하지 않은지 확인합니다."
+  },
+  {
+    "no": "34",
+    "title": "림 라이트 조명",
+    "tag": "복습",
+    "purpose": "머리와 어깨 윤곽 분리",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n기존 사진의 뒤쪽에서 약한 림 라이트가 비친 것처럼 머리카락과 어깨 윤곽에 은은한 빛만 더해 주세요. 밝은 테두리가 피부나 머리카락 전체를 덮지 않도록 하며 앞쪽 얼굴 밝기와 기존 배경을 그대로 유지해 주세요. 광륜처럼 과장된 효과는 제외하세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "머리카락 주변에 하얀 테두리나 합성 흔적이 없는지 확인합니다."
+  },
+  {
+    "no": "35",
+    "title": "85mm 인물 렌즈 느낌",
+    "tag": "복습",
+    "purpose": "배경 심도와 입체감 표현",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n85mm 인물 사진용 렌즈와 f/2.8 정도의 얕은 심도로 촬영한 듯한 부드러운 배경 흐림만 표현해 주세요. 인물의 눈과 실제 얼굴 디테일은 선명하게 유지하고 배경의 거리 차이가 자연스럽게 느껴지도록 해 주세요. 원본 얼굴 형태를 새로 변경하거나 실제 카메라 설정 및 촬영 사실을 주장하지 마세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "인물 윤곽과 안경 경계가 자연스럽고 배경이 과하게 뭉개지지 않았는지 확인합니다."
+  },
+  {
+    "no": "36",
+    "title": "비즈니스 전문가 프로필",
+    "tag": "현장 추천",
+    "purpose": "명함·동호회·온라인 소개용 완성형 스타일",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n신뢰감 있는 전문 인물 프로필로 완성해 주세요. 차콜 또는 네이비 정장 재킷과 단정한 밝은 셔츠, 은은한 회색 스튜디오 배경, 부드러운 확산광을 적용해 주세요. 원본 표정과 시선, 체형을 유지하고 가슴 위 바스트샷으로 구성해 주세요. 3:4 세로 비율을 요청하며 얼굴 주변 여백을 충분히 남겨 주세요. 신분증이나 공식 증명사진을 모방하지 말고 비공식 소개용으로 표현해 주세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "원본과 비교해 본인의 정체성·신뢰감과 의상이 자연스러운지 확인합니다."
+  },
+  {
+    "no": "37",
+    "title": "흑백 클래식 프로필",
+    "tag": "복습",
+    "purpose": "품격 있는 흑백 인물 사진",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n원본의 배경, 의상과 구도를 유지하면서 사진을 클래식 흑백 인물 사진으로 바꿔 주세요. 눈과 얼굴의 윤곽은 선명하게, 피부의 명암은 부드럽게 표현해 주세요. 깊은 검정과 차분한 회색 계조가 조화되도록 하고 주름을 지우거나 강조하지 마세요. 필름 사진 같은 은은한 질감만 더해 주세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "눈이 선명하고 어두운 영역의 디테일이 남아 있는지 확인합니다."
+  },
+  {
+    "no": "38",
+    "title": "고급 잡지 화보 스타일",
+    "tag": "복습",
+    "purpose": "품격 있는 인물 화보",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n절제된 고급 잡지의 에디토리얼 인물 사진처럼 표현해 주세요. 기존 의상과 자세를 유지하면서 차분한 무채색 스튜디오 배경과 부드러운 측면 조명을 적용해 주세요. 자연스러운 피부 결, 입체적인 명암, 깔끔한 상반신 구도를 사용하고 과한 패션 소품이나 문자, 잡지 표지 문구는 넣지 마세요. 4:5 세로 비율로 표현해 주세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "잡지 스타일이지만 실제 얼굴과 다른 모델처럼 바뀌지 않았는지 확인합니다."
+  },
+  {
+    "no": "39",
+    "title": "인생 2막의 우아한 프로필",
+    "tag": "복습",
+    "purpose": "자신감 있고 품위 있는 인물 사진",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n현재 나이의 자연스러운 아름다움과 자신감이 잘 드러나는 인물 프로필로 만들어 주세요. 원래 표정과 개성을 존중하고 부드러운 샴페인 베이지 배경과 따뜻한 스튜디오 조명을 적용해 주세요. 옷은 원본의 스타일을 유지하며 바스트샷으로 정돈해 주세요. 피부와 주름은 자연스럽게 남기고 실제 나이를 어려 보이게 바꾸지 마세요. 1:1 정사각형으로 얼굴 주변 여백을 확보해 주세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "과도하게 젊게 바뀌지 않았는지, 자연스러운 자신감이 느껴지는지 봅니다."
+  },
+  {
+    "no": "40",
+    "title": "영화 속 주인공 시네마틱 화보",
+    "tag": "복습",
+    "purpose": "절제된 영화 조명과 색감",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n인물을 영화의 한 장면처럼 표현해 주세요. 깊은 네이비 배경에 따뜻한 측면 광원, 절제된 청록과 오렌지 색조, 은은한 필름 질감을 적용하되 실제 피부색이 과하게 변하지 않도록 하세요. 기존 의상과 자세를 유지하며 4:5 세로 인물 화보로 구성하고 영화 제목이나 자막은 넣지 마세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "영화처럼 연출되지만 얼굴과 실제 나이가 유지되는지 확인합니다."
+  },
+  {
+    "no": "41",
+    "title": "레트로 아날로그 필름 프로필",
+    "tag": "복습",
+    "purpose": "추억 같은 필름 색감",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n원본의 사람·배경·의상은 그대로 유지하며 따뜻한 저채도 필름 색감과 은은한 입자만 적용해 주세요. 검은색을 조금 부드럽게 표현하고 실제 피부색 및 얼굴 세부는 남겨 주세요. 과장된 빛샘, 오래된 얼룩, 특정 연도 표시는 넣지 마세요. 원본 비율을 유지하세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "추억의 색감이 자연스럽고 디테일이 손상되지 않았는지 확인합니다."
+  },
+  {
+    "no": "42",
+    "title": "작가·독서인 프로필",
+    "tag": "복습",
+    "purpose": "저자 소개용 조용한 인물 화보",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n차분한 서재 배경과 부드러운 창가 자연광을 적용하여 작가 소개용 인물 사진으로 표현해 주세요. 기존 의상과 원래 손·포즈를 유지하고 원본에 없던 책을 억지로 손에 쥐도록 생성하지 마세요. 책장이 배경에 은은하게 보이도록 하고 3:4 세로 바스트 샷 구도에 여백을 남겨 주세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "실제 직업이나 저서에 관한 허위 글자를 넣지 않았는지 확인합니다."
+  },
+  {
+    "no": "43",
+    "title": "현대적인 사진관 완성형 프로필",
+    "tag": "현장 대체",
+    "purpose": "단정한 스튜디오 결과 한 번에 제작",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n깔끔한 아이보리 배경지와 부드러운 확산광, 원래 의상, 자연스러운 피부톤을 적용하여 현대적인 전문 사진관 인물 사진을 완성해 주세요. 가슴 위 상반신을 자연스럽게 배치하고 1:1 정사각형의 중앙에 얼굴이 들어오게 해 주세요. 원형 프로필 잘림을 고려한 여백을 주고 과도한 미화나 피부 보정을 피해주세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "얼굴 특징과 의상이 유지되고 카톡용으로 바로 자를 수 있는지 확인합니다."
+  },
+  {
+    "no": "44",
+    "title": "따뜻한 감성 프로필",
+    "tag": "현장 추천",
+    "purpose": "SNS와 카톡에 어울리는 편안한 사진",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n따뜻한 오후 햇살이 비치는 조용한 창가의 감성 인물 사진으로 완성해 주세요. 차분한 베이지톤과 은은한 배경 흐림, 부드러운 조명을 사용하고 원래 의상은 유지해 주세요. 원본의 표정과 포즈를 살리며 밝고 편안한 색감을 적용해 주세요. 카카오톡용 1:1 정사각형으로 만들고 원형 잘림을 고려하여 얼굴을 가운데에 두세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "감성 효과가 지나치지 않고 원본 인물의 인상이 유지되는지 봅니다."
+  },
+  {
+    "no": "45",
+    "title": "여행지 감성 프로필",
+    "tag": "복습",
+    "purpose": "여행·취미 모임용 프로필",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n배경을 햇살이 부드럽게 비치는 조용한 여행지의 산책로로 바꿔 주세요. 멀리 보이는 자연 풍경과 돌길은 은은하게 흐려지게 하고 인물이 주인공이 되도록 해 주세요. 기존 의상, 얼굴, 포즈를 바꾸지 말고 원본 조명과 배경의 빛을 조화시켜 주세요. 4:5 세로형으로 구성해 주세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "가짜 여행 기록으로 사용하지 않고 연출된 프로필로만 활용합니다."
+  },
+  {
+    "no": "46",
+    "title": "등산·산책 동호회 프로필",
+    "tag": "복습",
+    "purpose": "자연을 즐기는 취미 소개형 사진",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n기존 인물과 실제 옷차림을 유지하면서 배경만 초록빛 산책로와 멀리 보이는 산 능선으로 바꿔 주세요. 부드러운 아침 자연광, 자연스러운 초록색, 흐린 배경을 적용하고 실제 등산 기록과 혼동하지 않도록 연출된 취미 이미지로 제작해 주세요. 위험한 절벽이나 추가 장비를 만들지 마세요. 4:5 비율로 구성하세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "인물 경계와 자연 배경이 어우러지는지 확인합니다."
+  },
+  {
+    "no": "47",
+    "title": "봄 감성 프로필",
+    "tag": "복습",
+    "purpose": "계절의 분위기를 담은 일상 프로필",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n벚꽃이 은은하게 피어난 공원, 부드러운 오전 햇살과 파스텔 톤. 꽃잎을 얼굴에 과하게 겹치지 말고 원본 의상을 유지. 위 조건을 자연스럽게 적용해 주세요. 인물과 계절 배경의 빛을 조화시키고 1:1 정사각형 중심 구도를 적용하여 머리와 어깨 주변 여백을 확보해 주세요. 실제 여행이나 방문을 증명하는 사진처럼 사용하지 않는 연출 이미지로 만들어 주세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "계절 색감이 과하지 않고 원형 미리보기에서 얼굴이 잘리지 않는지 확인합니다."
+  },
+  {
+    "no": "48",
+    "title": "여름 감성 프로필",
+    "tag": "복습",
+    "purpose": "계절의 분위기를 담은 일상 프로필",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n푸른 나무와 밝은 여름 그늘, 선명하지만 지나치게 강하지 않은 초록색, 원본 의상 유지. 얼굴이 직사광선으로 하얗게 날아가지 않게 표현. 위 조건을 자연스럽게 적용해 주세요. 인물과 계절 배경의 빛을 조화시키고 1:1 정사각형 중심 구도를 적용하여 머리와 어깨 주변 여백을 확보해 주세요. 실제 여행이나 방문을 증명하는 사진처럼 사용하지 않는 연출 이미지로 만들어 주세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "계절 색감이 과하지 않고 원형 미리보기에서 얼굴이 잘리지 않는지 확인합니다."
+  },
+  {
+    "no": "49",
+    "title": "가을 감성 프로필",
+    "tag": "복습",
+    "purpose": "계절의 분위기를 담은 일상 프로필",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n따뜻한 단풍이 드리운 공원, 금빛 오후 햇살과 차분한 브라운 색감, 원본 의상 유지. 과한 주황색이 피부에 번지지 않게 표현. 위 조건을 자연스럽게 적용해 주세요. 인물과 계절 배경의 빛을 조화시키고 1:1 정사각형 중심 구도를 적용하여 머리와 어깨 주변 여백을 확보해 주세요. 실제 여행이나 방문을 증명하는 사진처럼 사용하지 않는 연출 이미지로 만들어 주세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "계절 색감이 과하지 않고 원형 미리보기에서 얼굴이 잘리지 않는지 확인합니다."
+  },
+  {
+    "no": "50",
+    "title": "겨울 감성 프로필",
+    "tag": "현장 추천",
+    "purpose": "계절의 분위기를 담은 일상 프로필",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n눈이 부드럽게 내리는 겨울 산책길, 따뜻한 베이지 울 코트와 니트 및 머플러를 자연스럽게 적용. 머리카락과 얼굴에는 과한 눈이나 인공적인 광택을 넣지 않기. 위 조건을 자연스럽게 적용해 주세요. 인물과 계절 배경의 빛을 조화시키고 1:1 정사각형 중심 구도를 적용하여 머리와 어깨 주변 여백을 확보해 주세요. 실제 여행이나 방문을 증명하는 사진처럼 사용하지 않는 연출 이미지로 만들어 주세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "계절 색감이 과하지 않고 원형 미리보기에서 얼굴이 잘리지 않는지 확인합니다."
+  },
+  {
+    "no": "51",
+    "title": "꽃 정원 감성 프로필",
+    "tag": "복습",
+    "purpose": "꽃과 자연광을 이용한 부드러운 분위기",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n배경만 작은 꽃들이 은은하게 피어 있는 정원으로 바꿔 주세요. 꽃이 원본 얼굴을 가리지 않도록 뒤쪽에 배치하고 파스텔 계열의 자연스러운 색감과 따뜻한 확산광을 적용해 주세요. 기존 옷과 표정은 유지하며 1:1 중심 구도를 사용하세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "꽃보다 인물이 먼저 보이고 피부색이 변하지 않았는지 확인합니다."
+  },
+  {
+    "no": "52",
+    "title": "축제와 기념일 프로필",
+    "tag": "복습",
+    "purpose": "축하 분위기를 담은 비공식 프로필",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n원본 사진의 인물과 옷을 그대로 유지하며 배경에 따뜻한 빛과 은은한 장식의 축하 공간을 표현해 주세요. 가짜 행사 명칭, 날짜·문자, 타인 얼굴은 새로 넣지 말고 작은 조명만 흐리게 처리해 주세요. 자연스럽고 밝은 분위기의 1:1 구도를 요청합니다.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "실제 행사 참석의 증거로 오해되지 않게 연출 이미지로 사용합니다."
+  },
+  {
+    "no": "53",
+    "title": "음악과 취미 스튜디오 프로필",
+    "tag": "복습",
+    "purpose": "음악 취미를 표현하는 소개 사진",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n배경을 조용한 음악 감상 공간처럼 꾸며 주세요. 멀리 있는 악기와 스피커는 은은하게 흐리게 하고 브랜드명이나 유명 인물 포스터는 넣지 마세요. 원본 사진의 손이나 자세는 그대로 유지하고 악기를 연주하는 모습으로 새로 바꾸지 마세요. 따뜻한 조명과 4:5 세로 구도를 활용하세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "원래 하지 않은 활동을 실제 기록으로 표현하지 않도록 확인합니다."
+  },
+  {
+    "no": "54",
+    "title": "부드러운 수채화 일러스트",
+    "tag": "복습",
+    "purpose": "사진을 그림형 프로필로 표현",
+    "prep": "본인 사진 1장",
+    "prompt": "첨부한 본인 사진을 부드러운 수채화 인물 일러스트로 변환해 주세요. 원본 인물의 전체적인 머리 모양, 표정, 안경 등 주요 특징과 포즈는 존중하되 실사 사진이 아닌 종이 위 색이 자연스럽게 번지는 그림으로 표현해 주세요. 따뜻한 크림색 배경, 은은한 파스텔 색상, 단순한 구성을 적용하고 얼굴 세부는 사진보다 단순화해 주세요. 원형 프로필에 맞게 1:1 비율로 얼굴 중심을 배치해 주세요. 글자나 워터마크를 넣지 말고 완성된 그림 한 장을 보여 주세요.",
+    "check": "그림이 되어도 식별 가능한 면이 남을 수 있습니다. 업로드 자체가 부담되면 58 또는 64를 선택합니다."
+  },
+  {
+    "no": "55",
+    "title": "연필 스케치 프로필",
+    "tag": "복습",
+    "purpose": "흑백 드로잉형 프로필",
+    "prep": "본인 사진 1장",
+    "prompt": "첨부한 본인 사진을 흰 종이에 정교하게 그린 연필 스케치 인물화로 변환해 주세요. 원본의 전체 실루엣과 머리 모양, 자연스러운 표정을 살리되 사진처럼 재현하지 말고 손으로 그린 연한 선과 부드러운 명암으로 표현해 주세요. 배경은 깨끗한 흰색 종이 질감으로 단순하게 정리하고 1:1 정사각형 구도를 요청합니다. 글자, 서명, 워터마크는 넣지 말고 그림 한 장을 직접 만들어 주세요.",
+    "check": "원형 자르기에 적합한지 확인합니다. 얼굴 사진 업로드가 부담되면 비식별 사진을 사용합니다."
+  },
+  {
+    "no": "56",
+    "title": "클래식 유화 초상화",
+    "tag": "복습",
+    "purpose": "그림으로 재해석한 품격 있는 프로필",
+    "prep": "본인 사진 1장",
+    "prompt": "첨부한 본인 사진의 전체적인 얼굴형, 헤어스타일, 자세, 표정, 실제 나이의 인상을 존중하면서 고전적인 유화 인물 초상화로 재해석해 주세요. 은은한 붓 터치, 자연스러운 물감 질감, 차분한 배경과 따뜻한 명암을 적용하고 특정 작가의 작품을 그대로 재현하지 마세요. 실사보다 그림의 느낌을 강조하되 인물의 개성을 유지하세요. 1:1 정사각형으로 구성하고 서명·문자·워터마크 없이 완성된 그림 한 장을 직접 보여 주세요.",
+    "check": "그림 스타일과 원형 구도가 자연스러운지 확인하세요. 원본 얼굴 업로드가 부담되면 비인물 사진을 사용합니다."
+  },
+  {
+    "no": "57",
+    "title": "따뜻한 캐릭터 일러스트",
+    "tag": "복습",
+    "purpose": "친근한 그림형 프로필",
+    "prep": "본인 사진 1장",
+    "prompt": "첨부한 본인 사진을 귀엽지만 과장되지 않은 독창적인 디지털 캐릭터 일러스트로 만들어 주세요. 머리 모양, 안경, 표정, 복장 등의 주요 특징을 살리고 눈과 얼굴을 과하게 변형하지 말아 주세요. 단순한 밝은 배경과 부드러운 선, 따뜻한 조화를 사용하며 특정 기존 캐릭터를 모방하지 마세요. 1:1 정사각형의 중앙에 배치하고 글자·로고 없이 그림 한 장을 보여 주세요.",
+    "check": "인물의 특징은 살리되 새로운 캐릭터로 연출되었는지 확인합니다."
+  },
+  {
+    "no": "58",
+    "title": "얼굴 없이 만드는 뒷모습 프로필",
+    "tag": "현장 대체",
+    "purpose": "본인 얼굴을 공개하지 않는 감성 사진",
+    "prep": "얼굴이 나오지 않는 본인 뒷모습 사진 1장",
+    "prompt": "첨부한 본인의 뒷모습 사진을 활용해 따뜻한 감성 프로필을 만들어 주세요. 얼굴은 새로 그리거나 앞모습으로 바꾸지 말고 뒷모습을 유지해 주세요. 기존 옷과 머리 모양은 그대로 두고 배경을 부드러운 햇살이 비치는 정원 산책길로 바꿔 주세요. 주변 공간은 단순하게 정돈하고 원형으로 잘리는 상황을 고려해 1:1 정사각형의 가운데에 인물을 배치해 주세요. 글자, 로고, 다른 인물을 넣지 말고 완성 이미지 한 장을 보여 주세요.",
+    "check": "얼굴 또는 이름·주소 같은 식별 정보가 드러나지 않는지 확인합니다."
+  },
+  {
+    "no": "59",
+    "title": "스타일 참고 사진 2장 활용",
+    "tag": "복습",
+    "purpose": "인물과 디자인 참조 분리",
+    "prep": "본인 원본 1장 + 사용 권한이 있는 스타일 참고 사진 1장",
+    "prompt": "첫 번째 첨부 사진은 최종 결과물의 본인 원본이므로 얼굴형, 이목구비, 피부색, 실제 나이, 헤어스타일과 체형을 최대한 유지해 주세요. 두 번째 사진은 사용 권한이 있는 참고 사진입니다. 두 번째의 색감, 조명 방향, 배경 분위기, 의상 스타일만 참고하고 등장 인물의 얼굴, 몸, 고유 캐릭터, 글자와 로고는 가져오지 마세요. 첫 번째 원본에 자연스럽게 조화되는 새로운 인물 사진을 1:1 구도로 한 장 만들어 주세요.",
+    "check": "두 번째 인물의 얼굴로 바뀌지 않았고 참조 스타일만 반영되었는지 확인합니다."
+  },
+  {
+    "no": "60",
+    "title": "오래된 사진 자연스럽게 복원",
+    "tag": "복습",
+    "purpose": "훼손된 사진의 기술적 복원",
+    "prep": "본인 또는 사용 동의를 받은 오래된 사진",
+    "prompt": "첨부한 오래된 사진의 인물, 당시 나이, 당시 옷, 표정과 배경, 시대적 분위기를 유지하여 빛바랜 색, 작은 긁힘과 얼룩, 밝기 및 선명도를 가능한 범위에서 개선해 주세요. 원래 흑백이면 흑백을 유지하고 얼굴 생김새를 추정해 새롭게 만들지 마세요. 판별 불가능한 부분은 억지로 복원하지 않고 남겨 주세요. 사진에 없던 사람, 사물, 시대적 요소를 추가하지 말고 원본에 충실한 복원 이미지 한 장을 보여 주세요.",
+    "check": "AI 복원은 잃어버린 정보를 정확히 되찾는 것이 아니라 추정할 수 있습니다. 원본은 반드시 별도 보관합니다."
+  },
+  {
+    "no": "61",
+    "title": "흑백 사진의 신중한 컬러화",
+    "tag": "복습",
+    "purpose": "추정 색을 사용한 창작형 복원",
+    "prep": "사용 권한이 있는 흑백 사진 1장",
+    "prompt": "첨부한 권한 있는 흑백 사진에 자연스럽고 절제된 색상을 입혀 주세요. 사람의 얼굴과 표정, 당시 의상, 배경, 구도와 명암은 유지하고 원래 색을 알 수 없는 부위는 차분하고 일반적인 색감을 적용해 주세요. 실제 역사적 색상으로 단정하지 말고 원본과 구별되는 창작형 컬러화 결과 한 장을 만들어 주세요. 사람이나 물체를 새로 추가하거나 얼굴을 현대적으로 미화하지 마세요.",
+    "check": "추정된 색이므로 실제 당시 색과 일치한다고 설명하지 않습니다."
+  },
+  {
+    "no": "62",
+    "title": "원본과 보정본 참조 역할 지정",
+    "tag": "복습",
+    "purpose": "원본 정체성과 중간 결과의 스타일 유지",
+    "prep": "본인 최초 원본 + 본인 중간 보정본",
+    "prompt": "첫 번째 사진은 제 최초 원본, 두 번째 사진은 마음에 드는 중간 보정본입니다. 원본을 얼굴·체형·나이·피부색의 기준으로 사용하고 두 번째는 배경·조명·색감·의상의 기준으로 사용해 주세요. 두 번째 이미지에서 이미 원본 인물과 달라진 얼굴 특징은 첫 번째를 우선해 최대한 원상에 가깝게 정돈하세요. 추가 미화나 새로운 구도는 금지하고 최종 1:1 이미지 한 장을 보여 주세요.",
+    "check": "두 이미지의 역할이 뒤바뀌지 않았는지 확인합니다. 반복 편집 시 최초 원본을 다시 사용하세요."
+  },
+  {
+    "no": "63",
+    "title": "가족·친구와 함께 찍은 기념사진 정리",
+    "tag": "복습",
+    "purpose": "동의받은 단체 사진의 밝기 및 색감 보정",
+    "prep": "모든 인물의 동의가 확인된 사진",
+    "prompt": "첨부한 사진은 등장하는 모든 인물의 업로드 및 편집 동의를 받은 사진입니다. 각 사람의 얼굴·실제 나이·체형과 위치, 인원수, 자세 및 배경을 그대로 유지해 주세요. 전체 밝기와 화이트밸런스만 부드럽게 정리하고 얼굴을 교체하거나 사람을 추가·제거하지 마세요. 한 사람만 과하게 밝히거나 미화하지 말고 원본 비율로 완성 이미지 한 장을 보여 주세요.",
+    "check": "실습 전 모든 인물의 동의를 직접 확인합니다. 동의가 없으면 사진을 올리지 않습니다. 단체 사진은 얼굴 검증이 더 어려우므로 원본을 보관합니다."
+  },
+  {
+    "no": "64",
+    "title": "얼굴 없이 만드는 나의 취미 프로필",
+    "tag": "현장 대체",
+    "purpose": "책·꽃·풍경을 이용한 비인물 프로필",
+    "prep": "본인이 촬영했거나 사용 권한이 있는 소품·풍경 사진 1장",
+    "prompt": "첨부한 제가 촬영한 취미 소품 또는 풍경 사진을 바탕으로 따뜻한 감성의 카카오톡 프로필 이미지를 만들어 주세요. 사진 속 핵심 소품이나 풍경의 형태와 고유 색감을 유지하면서 밝기와 구성만 정돈해 주세요. 창가 자연광처럼 부드러운 조명, 차분한 배경, 여백이 있는 미니멀한 1:1 정사각형을 적용해 주세요. 사람의 얼굴, 이름, 주소, 상표, 글자, 워터마크를 새로 추가하지 마세요. 원형 프로필에서도 주요 소품이 잘 보이는 이미지 한 장을 보여 주세요.",
+    "check": "인물 사진을 업로드하지 않고도 완성할 수 있는 실습입니다."
+  },
+  {
+    "no": "65",
+    "title": "얼굴이 다르게 생성되었을 때",
+    "tag": "현장 지원",
+    "purpose": "원본 정체성 회복",
+    "prep": "본인 원본과 AI 편집본 각각 1장",
+    "prompt": "첫 번째 첨부 사진은 실제 제 원본 사진이고, 두 번째 첨부 사진은 AI로 편집한 결과입니다. 두 사진을 비교해 주세요. 두 번째의 배경과 의상, 조명은 유지하되 원본과 달라진 얼굴형, 눈매, 코, 입, 피부색, 실제 나이, 헤어라인, 표정의 특징을 첫 번째 사진에 최대한 가깝게 복원해 주세요. 과도한 미화나 얼굴 축소를 하지 말고 자연스러운 피부 질감과 주름을 유지해 주세요. 결과물은 수정된 이미지 한 장으로 보여 주세요. 글자나 로고를 넣지 마세요.",
+    "check": "원본과 다시 비교하세요. 여전히 다르다면 반복 생성보다 원본 또는 다른 보정본을 선택합니다."
+  },
+  {
+    "no": "66",
+    "title": "조금 더 밝게 또는 어둡게 수정",
+    "tag": "현장 지원",
+    "purpose": "노출과 자연스러운 밝기 조절",
+    "prep": "편집본 1장, 가능하면 최초 원본 함께 첨부",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n현재 첨부한 편집 결과에서 얼굴과 배경의 전체 밝기만 한 단계 자연스럽게 조절해 주세요. 어두운 얼굴은 그림자를 부드럽게 밝히고 너무 밝은 얼굴은 하이라이트 디테일을 되살려 주세요. 옷, 배경, 표정, 피부색과 구도는 그대로 유지하며 과도하게 뽀얗게 만들지 마세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "한 번에 밝기만 바뀌었는지 확인합니다."
+  },
+  {
+    "no": "67",
+    "title": "과도한 피부 보정 되돌리기",
+    "tag": "복습",
+    "purpose": "자연스러운 피부 복원",
+    "prep": "편집본 1장, 가능하면 최초 원본 함께 첨부",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n현재 편집본에서 인위적으로 매끈해진 피부 보정만 줄여 주세요. 피부의 모공과 실제 나이에 어울리는 잔주름, 자연스러운 색 차이를 복원하고 원래 얼굴형과 피부색을 유지해 주세요. 기존 조명·배경·옷·표정은 유지하세요. 가능하면 원본 사진도 함께 첨부한 경우 원본 질감을 기준으로 적용해 주세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "피부가 플라스틱처럼 반짝이거나 지나치게 매끄럽지 않은지 확인합니다."
+  },
+  {
+    "no": "68",
+    "title": "머리카락과 옷의 경계 수정",
+    "tag": "현장 지원",
+    "purpose": "합성 흔적 개선",
+    "prep": "편집본 1장, 가능하면 최초 원본 함께 첨부",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n현재 사진에서 배경과 머리카락, 목, 어깨, 의상이 만나는 경계에 어색한 잘림이나 흰 테두리가 있는 부분만 자연스럽게 수정해 주세요. 머리카락의 가는 결을 살리고 원래 헤어스타일과 체형을 유지해 주세요. 기존 배경의 색상, 얼굴, 표정, 의상 디자인, 전체 구도는 바꾸지 마세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "머리카락·목·어깨의 경계를 확대해서 살펴봅니다."
+  },
+  {
+    "no": "69",
+    "title": "배경만 다시 변경",
+    "tag": "현장 지원",
+    "purpose": "원하는 사항만 정확히 수정",
+    "prep": "편집본 1장, 가능하면 최초 원본 함께 첨부",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n현재 첨부한 결과물에서 배경만 깔끔한 연회색 스튜디오 배경으로 다시 바꿔 주세요. 얼굴, 표정, 눈매, 헤어스타일, 의상, 자세, 몸의 비율, 사진의 밝기는 변경하지 마세요. 배경의 그림자와 인물의 경계는 실제 촬영처럼 자연스럽게 처리해 주세요. 현재 사진 비율을 유지하세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "배경 이외의 변경이 없는지 원본과 비교합니다."
+  },
+  {
+    "no": "70",
+    "title": "안경 형태 복원",
+    "tag": "복습",
+    "purpose": "원래 안경을 되살리는 부분 수정",
+    "prep": "원본 + 수정 대상 이미지",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n첫 번째 사진은 원본이고 두 번째 사진은 수정 대상입니다. 수정 대상에서 사라진 안경 또는 바뀐 안경테의 모양, 크기, 색, 다리, 위치만 첫 번째 사진에 가깝게 자연스럽게 복원해 주세요. 눈의 크기와 위치, 얼굴형 및 표정은 바꾸지 말고 렌즈에 과한 반사를 만들지 마세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "안경과 눈 경계가 자연스럽고 실제 안경 특징이 유지되는지 확인합니다."
+  },
+  {
+    "no": "71",
+    "title": "점·주근깨 등 고유 특징 복원",
+    "tag": "복습",
+    "purpose": "사라진 고유 특징만 살리기",
+    "prep": "원본 + 수정 대상 이미지",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n첫 번째 사진은 본인 원본이고 두 번째는 수정 대상입니다. 원본에서 실제로 확인되는 점, 주근깨, 잔주름, 표정선이 편집 과정에서 없어졌다면 그 특징만 자연스럽게 복원해 주세요. 존재하지 않는 점이나 흉터를 추가하지 말고 나머지 얼굴 비율, 옷·배경·밝기는 유지해 주세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "새로운 특징이 만들어지지 않았는지 원본과 비교합니다."
+  },
+  {
+    "no": "72",
+    "title": "과장된 눈과 얼굴 비율 수정",
+    "tag": "복습",
+    "purpose": "원래 눈매 및 얼굴 구조 회복",
+    "prep": "원본 + 수정 대상 이미지",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n첫 번째 원본 사진을 기준으로 두 번째 수정 대상에서 과장된 눈 크기, 눈 사이 간격, 얼굴 폭과 턱선의 변경 부분만 가능한 범위에서 되돌려 주세요. 원본의 자연스러운 표정과 나이, 피부색을 우선하고 새 화장이나 속눈썹을 추가하지 마세요. 배경과 의상 및 구도는 유지하세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "얼굴 일치도가 충분하지 않으면 최초 원본 또는 기존의 더 자연스러운 편집본을 사용합니다."
+  },
+  {
+    "no": "73",
+    "title": "헤어스타일·헤어라인 복원",
+    "tag": "복습",
+    "purpose": "바뀐 머리 특징만 제한 수정",
+    "prep": "원본 + 수정 대상 이미지",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n첫 번째 사진의 원래 헤어스타일, 머리색, 가르마 방향과 헤어라인을 기준으로 두 번째 이미지에서 달라진 머리 영역만 자연스럽게 수정해 주세요. 머리숱을 임의로 늘리거나 얼굴형과 이마 크기를 바꾸지 말고 기존 배경과 옷과 표정을 유지하세요. 머리카락 경계에 합성 흔적을 남기지 마세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "원본 머리 모양과 실제 헤어라인을 직접 비교합니다."
+  },
+  {
+    "no": "74",
+    "title": "체형·어깨선 복원",
+    "tag": "복습",
+    "purpose": "과장된 체형을 원본에 가깝게 되돌리기",
+    "prep": "원본 + 수정 대상 이미지",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n첫 번째 사진에서 실제 확인되는 어깨폭, 목 길이, 상체 비율을 기준으로 두 번째 편집본에서 변형된 신체 영역만 되돌려 주세요. 원래 의상 느낌과 얼굴, 배경은 유지하며 살을 빼거나 더하는 식으로 체형을 미화하지 마세요. 원본에서 보이지 않는 몸 부분은 추정해 생성하지 마세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "옷과 어깨선이 자연스럽고 몸이 늘어나거나 줄어들지 않았는지 확인합니다."
+  },
+  {
+    "no": "75",
+    "title": "1:1 카카오톡 원형 프로필 맞춤",
+    "tag": "현장 필수",
+    "purpose": "정사각형 프사 크기 및 여백",
+    "prep": "완성 사진 1장, 이미 정사각형에 적합하면 AI 실행 생략",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n첨부한 완성 프로필 사진의 얼굴과 의상, 배경의 분위기는 그대로 유지한 상태에서 카카오톡 프로필 사진용 1:1 정사각형으로 구도를 조정해 주세요. 원형으로 잘려 표시되는 상황을 고려하여 얼굴과 머리 전체를 중앙 원 안에 배치하고 머리 위, 양옆, 어깨 주변에 여백을 만들어 주세요. 얼굴이 프레임을 지나치게 가득 채우지 않게 하고 필요한 경우 배경만 자연스럽게 확장해 주세요. 원본 인물의 신체나 얼굴을 늘리거나 압축하지 마세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "갤러리 또는 카톡에서 실제 원형 미리보기를 확인합니다. 이미 적절하면 AI 재생성 없이 갤러리 자르기를 쓰세요."
+  },
+  {
+    "no": "76",
+    "title": "3:4 소개 자료용 재구성",
+    "tag": "복습",
+    "purpose": "소개 카드 및 인쇄 자료용 세로 사진",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n원래 인물의 얼굴, 의상, 표정, 배경을 최대한 유지하며 3:4 세로 비율로 재구성해 주세요. 머리 전체와 가슴 위 상반신이 자연스럽게 들어오도록 하고 머리 위와 양옆에 충분한 여백을 확보해 주세요. 필요한 경우 배경만 확장하며 얼굴과 체형을 늘리거나 새롭게 생성하지 마세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "정확한 비율은 갤러리에서 확인하며 인쇄에 필요한 실제 해상도는 별도로 확인합니다."
+  },
+  {
+    "no": "77",
+    "title": "4:5 인스타그램 게시물 맞춤",
+    "tag": "복습",
+    "purpose": "상반신 세로형 게시물",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n첨부한 기존 프로필 사진의 얼굴, 옷, 표정, 배경 분위기를 유지하면서 인스타그램 게시물용 4:5 세로형 비율로 구도를 조정해 주세요. 머리 위는 약간 여유를 두고 상반신이 자연스럽게 보이도록 하며 얼굴을 위쪽 중앙에 배치해 주세요. 필요한 경우 배경만 자연스럽게 확장하고 신체 비율을 변형하지 마세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "저장 후 실제 비율을 확인하고 필요하면 갤러리 편집을 이용합니다."
+  },
+  {
+    "no": "78",
+    "title": "9:16 카카오톡 배경·스토리 맞춤",
+    "tag": "복습",
+    "purpose": "스마트폰 세로형 배경용 사진",
+    "prep": "본인 원본 사진 1장 (필요하면 직전 편집본)",
+    "prompt": "[고정 요소]\n첨부한 본인 원본 사진을 정체성의 최우선 참조 이미지로 사용해 주세요. 얼굴형·골격, 눈·코·입의 형태와 위치, 피부색, 실제 나이, 점·주근깨·자연스러운 주름, 헤어라인과 체형을 최대한 유지해 주세요. 별도 요청이 없는 표정·시선·머리 모양·안경·의상·배경은 그대로 유지하고 아래에 지정한 요소만 변경해 주세요. 정체성이 스타일보다 우선입니다.\n[변경 요소]\n첨부한 사진의 인물과 기존 분위기를 유지하면서 9:16 세로형 스마트폰 화면용 이미지를 만들어 주세요. 얼굴은 화면의 위쪽 중앙 부근에 자연스럽게 배치하고 상단과 하단에 여백을 확보해 주세요. 배경을 자연스럽게 연장하되 원본에 없는 전신을 무리하게 만들지 말고 얼굴·몸을 늘리지 마세요. 화면 인터페이스의 글자나 아이콘은 넣지 마세요.\n[결과 조건]\n과도한 미화, 피부 질감 삭제, 신체 왜곡, 가짜 글자·로고·워터마크 추가를 금지합니다. 인물과 배경 경계를 자연스럽게 처리하고 요청한 요소 외에는 변경하지 마세요. 이미지 편집이 가능한 경우 완성된 이미지 한 장을 보여 주세요.",
+    "check": "기기별 카카오톡 배경 미리보기에서 요소가 가리지 않는지 확인합니다."
+  },
+  {
+    "no": "79",
+    "title": "나만의 맞춤형 프로필 설계",
+    "tag": "현장 대체",
+    "purpose": "AI가 원하는 스타일을 질문하고 사진을 제작",
+    "prep": "본인 사진 + 원하는 선택 답변",
+    "prompt": "당신은 스마트폰 초보자를 돕는 사진관 프로필 사진 전문가입니다. 제가 첨부한 제 사진의 정체성과 실제 나이를 최대한 유지하는 것을 가장 중요하게 생각해 주세요. 먼저 원하는 용도를 ① 카카오톡 ② 모임 소개 ③ SNS ④ 기타 중 고르도록 질문하고 제가 답할 때까지 기다려 주세요. 다음으로 배경 ① 연회색 ② 베이지 ③ 네이비 ④ 카페 ⑤ 자연 중 선택하게 하고, 다음에는 의상 ① 원본 그대로 ② 정장 ③ 니트 ④ 셔츠 중 선택하게 해 주세요. 마지막으로 분위기 ① 밝고 친근한 ② 차분한 전문가 ③ 따뜻한 감성 ④ 흑백 클래식 중 선택하게 해 주세요. 한 번에 한 가지 질문만 하세요. 제가 모든 선택을 하면 먼저 변경할 내용을 간단히 요약하고, 제가 제작을 요청하면 이미지 한 장을 생성해 주세요. 얼굴형, 이목구비, 피부색, 나이, 표정, 체형을 가능한 그대로 유지하고 과도한 미화나 글자, 로고를 넣지 마세요. 카카오톡은 1:1, 소개용은 3:4, SNS 게시물은 4:5 비율을 기본으로 요청하세요.",
+    "check": "질문에 답한 뒤 최종 제작을 요청합니다."
+  },
+  {
+    "no": "80",
+    "title": "완성 사진 최종 검토",
+    "tag": "현장 지원",
+    "purpose": "용도에 맞는 최종 결과 선택",
+    "prep": "원본 + 완성본, 짝과 직접 비교하는 방식으로 대체 가능",
+    "prompt": "첨부한 사진 중 첫 번째는 제 원본이고 나머지는 AI 편집본입니다. 외모 자체나 매력도를 평가하지 말고 원본 정체성 유지, 자연스러운 조명·피부 질감, 배경 및 의상 경계, 과도한 보정 여부, 카카오톡 원형 구도 적합성만 점검해 주세요. 편집본마다 개선할 부분을 한 문장으로 설명하고 카카오톡 프로필용으로 가장 적합한 한 장을 추천해 주세요. 제 얼굴을 새로 생성하거나 사진을 수정하지 말고 결과는 쉬운 한국어로 설명해 주세요.",
+    "check": "AI 평가는 보조이며 최종 선택은 본인이 합니다."
+  }
+];
+
+/* ===== 화면 생성 ===== */
+const TAG_CLASS = { "현장 필수": "b-must", "현장 추천": "b-rec", "현장 대체": "b-alt", "현장 지원": "b-sup", "강사 시연": "b-demo", "복습": "b-rev" };
+const $ = (s, el = document) => el.querySelector(s);
+function esc(s) { return String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])); }
+
+// 미션
+$("#missions").innerHTML = MISSIONS.map((m, i) => `
+  <li><a href="#p${m.no}">
+    <span class="m-step">STEP ${i + 1}</span>
+    <span class="m-no">${m.no}</span>
+    <span class="m-title">${esc(m.title)}</span>
+    ${m.must ? '<span class="m-req">필수</span>' : ""}
+    <span class="m-arrow" aria-hidden="true">→</span>
+  </a></li>`).join("");
+
+// 안전수칙
+$("#safety").innerHTML = SAFETY.map((s, i) => `
+  <details${i === 0 ? " open" : ""}>
+    <summary><span class="step">${i + 1}</span><span class="s-title">${esc(s.title)}</span><span class="chev" aria-hidden="true"></span></summary>
+    <div class="body">${esc(s.text)}</div>
+  </details>`).join("");
+$("#accToggle").addEventListener("click", e => {
+  const all = document.querySelectorAll("#safety details");
+  const openAll = [...all].some(d => !d.open);
+  all.forEach(d => d.open = openAll);
+  e.currentTarget.textContent = openAll ? "모두 접기" : "모두 펼치기";
+});
+
+// 챕터 메뉴
+$("#chapnav").innerHTML = CHAPTERS.map(c => `<a href="#${c.id}" data-ch="${c.id}">CH${c.no}</a>`).join("");
+
+// 챕터 + 카드
+$("#chapters").innerHTML = CHAPTERS.map(c => {
+  const list = PRACTICES.filter(p => +p.no >= c.from && +p.no <= c.to);
+  return `
+  <section class="chapter" id="${c.id}" aria-labelledby="${c.id}-t">
+    <div class="ch-head">
+      <span class="c tl"></span><span class="c tr"></span><span class="c bl"></span><span class="c br"></span>
+      <span class="ch-en">CHAPTER ${c.no}</span>
+      <h2 id="${c.id}-t">${esc(c.title)}</h2>
+      <div class="ch-info"><span class="range">실습 ${String(c.from).padStart(2, "0")}~${String(c.to).padStart(2, "0")} · ${list.length}종</span><span class="exif">${c.exif}</span></div>
+    </div>
+    <div class="cards">${list.map(cardHTML).join("")}</div>
+  </section>`;
+}).join("");
+
+function cardHTML(p) {
+  return `
+  <article class="card" id="p${p.no}" aria-labelledby="t${p.no}">
+    <div class="card-top">
+      <div class="num" aria-hidden="true">${p.no}</div>
+      <div class="card-head">
+        <div class="badges"><span class="badge ${TAG_CLASS[p.tag] || "b-rev"}">${p.tag === "복습" ? "복습" : "[" + esc(p.tag) + "]"}</span></div>
+        <h3 id="t${p.no}"><span class="sr" style="position:absolute;left:-9999px">실습 ${p.no}. </span>${esc(p.title)}</h3>
+      </div>
+    </div>
+    <p class="purpose">${esc(p.purpose)}</p>
+    <div class="prep"><span class="label">준비 자료</span><span>${esc(p.prep)}</span></div>
+    <div class="prompt-wrap">
+      <div class="prompt-label"><span>복사할 프롬프트</span><span class="exif">PROMPT ${p.no}</span></div>
+      <pre class="prompt" id="pt${p.no}">${esc(p.prompt)}</pre>
+      <button type="button" class="copy-btn" data-no="${p.no}" aria-describedby="t${p.no}">프롬프트복사</button>
+    </div>
+    <div class="check"><span class="label">결과 확인</span><span>${esc(p.check)}</span></div>
+  </article>`;
+}
+
+/* ===== 복사 ===== */
+const BY_NO = Object.fromEntries(PRACTICES.map(p => [p.no, p]));
+function fallbackCopy(text) {
+  const ta = document.createElement("textarea");
+  ta.value = text;
+  ta.setAttribute("readonly", "");
+  ta.style.cssText = "position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;font-size:16px;";
+  document.body.appendChild(ta);
+  ta.focus();
+  ta.select();
+  ta.setSelectionRange(0, text.length);
+  let ok = false;
+  try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+  document.body.removeChild(ta);
+  return ok;
+}
+async function copyText(text) {
+  if (navigator.clipboard && window.isSecureContext) {
+    try { await navigator.clipboard.writeText(text); return true; } catch (e) { /* 아래 대체 방식 사용 */ }
+  }
+  return fallbackCopy(text);
+}
+let toastTimer;
+function toast(msg) {
+  const t = $("#toast");
+  t.textContent = msg;
+  t.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.classList.remove("show"), 2000);
+}
+document.addEventListener("click", async e => {
+  const btn = e.target.closest(".copy-btn");
+  if (!btn) return;
+  const p = BY_NO[btn.dataset.no];
+  const ok = await copyText(p.prompt);
+  if (ok) {
+    btn.classList.add("done");
+    btn.textContent = "프롬프트 복사완료";
+    toast("복사되었습니다. AI 대화창에 붙여넣기 하세요");
+  } else {
+    // 복사가 막힌 환경: 프롬프트를 선택해 두어 길게 눌러 복사할 수 있게 함
+    const pre = document.getElementById("pt" + p.no);
+    const r = document.createRange(); r.selectNodeContents(pre);
+    const sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(r);
+    toast("자동 복사가 안 되는 환경입니다. 선택된 글을 길게 눌러 복사하세요");
+  }
+});
+
+/* ===== 글자 크기 ===== */
+function setFs(v) {
+  document.documentElement.style.setProperty("--fs", v);
+  document.querySelectorAll(".fontctl button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.fs === v)));
+}
+document.querySelectorAll(".fontctl button").forEach(b => b.addEventListener("click", () => setFs(b.dataset.fs)));
+
+/* ===== TOP 버튼 ===== */
+const topBtn = $("#topBtn");
+window.addEventListener("scroll", () => topBtn.classList.toggle("show", window.scrollY > 400), { passive: true });
+topBtn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+
+/* ===== 현재 챕터 표시 ===== */
+const navLinks = [...document.querySelectorAll("#chapnav a")];
+if ("IntersectionObserver" in window) {
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(en => {
+      if (en.isIntersecting) {
+        navLinks.forEach(a => a.classList.toggle("active", a.dataset.ch === en.target.id));
+        const act = navLinks.find(a => a.dataset.ch === en.target.id);
+        const sc = $("#chapnav");
+        if (act && sc.scrollWidth > sc.clientWidth) sc.scrollTo({ left: act.offsetLeft - sc.clientWidth / 2 + act.clientWidth / 2, behavior: "smooth" });
+      }
+    });
+  }, { rootMargin: "-90px 0px -65% 0px" });
+  document.querySelectorAll(".chapter").forEach(s => io.observe(s));
+}
+
+/* 주소#p06 으로 들어왔을 때 화면 생성 후 위치 맞추기 */
+if (location.hash) {
+  const el = document.getElementById(location.hash.slice(1));
+  if (el) setTimeout(() => el.scrollIntoView(), 60);
+}
+</script>
+</body>
+</html>
