@@ -196,7 +196,7 @@ button{font-family:inherit}
 .prompt-label .exif{font-weight:600;color:var(--gold-dark);letter-spacing:.1em;font-size:13px}
 .prompt{background:var(--beige);border:1px solid var(--beige-line);border-left:4px solid var(--gold);border-radius:10px;padding:18px 20px;
   font-size:calc(clamp(18px, 2.4vw, 22px) * var(--fs));line-height:1.85;white-space:pre-wrap;color:var(--ink);margin:0;font-family:var(--sans)}
-.copy-btn{display:block;width:100%;max-width:420px;margin:14px auto 0;min-height:58px;border:0;border-radius:12px;cursor:pointer;
+.copy-btn{display:block;width:100%;max-width:420px;margin:0 auto 14px;min-height:58px;border:0;border-radius:12px;cursor:pointer;
   background:var(--green);color:#fff;font-size:calc(21px * var(--fs));font-weight:800;letter-spacing:.02em;transition:background .2s, transform .1s;box-shadow:0 3px 0 rgba(0,0,0,.15)}
 .copy-btn:hover{filter:brightness(1.06)}
 .copy-btn:active{transform:translateY(2px);box-shadow:none}
@@ -1201,8 +1201,8 @@ function cardHTML(p) {
     <div class="prep"><span class="label">준비 자료</span><span>${esc(p.prep)}</span></div>
     <div class="prompt-wrap">
       <div class="prompt-label"><span>복사할 프롬프트</span><span class="exif">PROMPT ${p.no}</span></div>
-      <pre class="prompt" id="pt${p.no}">${esc(p.prompt)}</pre>
       <button type="button" class="copy-btn" data-no="${p.no}" aria-describedby="t${p.no}">프롬프트복사</button>
+      <pre class="prompt" id="pt${p.no}">${esc(p.prompt)}</pre>
     </div>
     <div class="check"><span class="label">결과 확인</span><span>${esc(p.check)}</span></div>
   </article>`;
